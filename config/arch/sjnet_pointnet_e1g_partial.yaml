@@ -1,0 +1,6 @@
+aux_decay:
+  start_epoch: 10
+  end_epoch: 25
+  aux2: 0.30
+  aux4: 0.15
+  aux8: 0.10

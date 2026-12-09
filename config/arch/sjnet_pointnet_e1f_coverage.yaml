@@ -1,0 +1,9 @@
+base_run: logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class
+train:
+  max_epochs: 100
+  lr: 0.001
+  min_lr: 0.00001
+  wup_epochs: 5
+  cos_epochs: 95
+  early_stopping:
+    enabled: false
