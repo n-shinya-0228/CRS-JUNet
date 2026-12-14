@@ -205,7 +205,7 @@ PowerShell
 
   `diskpart`
 
-  `select vdisk file="C:\Users\shiny\AppData\Local\wsl\{fc216d3d-7b84-4de5-856f-fa58b2634af0}\ext4.vhdx"`
+  `select vdisk file="C:\Users\ns\AppData\Local\wsl\{5f75670d-2d26-4209-b3fc-12e2169c6809}\ext4.vhdx"`
 
   `attach vdisk readonly`
 

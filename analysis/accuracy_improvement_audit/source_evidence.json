@@ -1,0 +1,3659 @@
+{
+  "as_of": "2026-12-11T18:07:02.108128+09:00",
+  "branch": "lab_desk",
+  "head": "0c2b0974b1bfaecd49b9131c4a9fe9d2b2bcbc09",
+  "start": {
+    "time_jst": "2026-12-11 17:50",
+    "git_status": "## lab_desk...origin/lab_desk (clean before audit)",
+    "pid": 2263,
+    "gpu": "RTX 5060 Ti, 14228/16311 MiB, utilization 86%",
+    "C_free_GiB_df": 27,
+    "WSL_free_GiB_df": 648
+  },
+  "files": [
+    {
+      "path": "build_donors_e1e.py",
+      "bytes": 11199,
+      "sha256": "08002ec558ed6145071e25f6fd0e15398dc102e1f86fd2b374f0170e5412b9c7",
+      "anchors": []
+    },
+    {
+      "path": "compare_pointnet_paper_e1d.py",
+      "bytes": 3475,
+      "sha256": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+      "anchors": []
+    },
+    {
+      "path": "copy_paste_database_e0c_trainonly/manifest.json",
+      "bytes": 29906133,
+      "sha256": "4f4f885b73a0294e2a477f1fbf81f862391233212e23718cd0c18405b9ff78b2",
+      "anchors": []
+    },
+    {
+      "path": "copy_paste_database_e1e_new4_trainonly/manifest.json",
+      "bytes": 4763620,
+      "sha256": "5219c6e2394c7eae4781f49af04e509678aeaf8d2c641fce53cf1cb4e6a17be0",
+      "anchors": []
+    },
+    {
+      "path": "evaluate_pointnet_fixed_alpha_sensitivity.py",
+      "bytes": 30012,
+      "sha256": "50c1f8cbaf576773b9880341a47208a6052c28fb06522977e99028646d77b58d",
+      "anchors": [
+        {
+          "line": 82,
+          "code": "def original_predictions(logits, features):"
+        },
+        {
+          "line": 235,
+          "code": "evaluator.addBatch(predictions, labels)"
+        }
+      ]
+    },
+    {
+      "path": "generate_point_features.py",
+      "bytes": 23553,
+      "sha256": "f6628e85dc935aad2cb7bc54e959ed843b312e55919e56eb657e76992aef2a2c",
+      "anchors": [
+        {
+          "line": 185,
+          "code": "def validate_feature_shapes("
+        }
+      ]
+    },
+    {
+      "path": "lib/dataset/SemanticKitti_PointNet.py",
+      "bytes": 21647,
+      "sha256": "c1f1b2e59de05cfdafb301cd16a7ea8ea8180f7c53b64d115614bd92770bebce",
+      "anchors": [
+        {
+          "line": 439,
+          "code": "def __getitem__(self, index):"
+        },
+        {
+          "line": 532,
+          "code": "drop_mask = (torch.rand(proj_tensor.shape[1:]) > 0.10).unsqueeze(0).float()"
+        }
+      ]
+    },
+    {
+      "path": "lib/dataset/SemanticKitti_PointNet_BasicRawCopyPaste_E1c.py",
+      "bytes": 2988,
+      "sha256": "706b43310b3185b6449b5af99e7289fe6d53cb58401e4e4d8e05f4bf016dafe3",
+      "anchors": [
+        {
+          "line": 19,
+          "code": "def __getitem__(self, index):"
+        }
+      ]
+    },
+    {
+      "path": "lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py",
+      "bytes": 5043,
+      "sha256": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+      "anchors": [
+        {
+          "line": 38,
+          "code": "def __getitem__(self, index):"
+        }
+      ]
+    },
+    {
+      "path": "lib/models/SJNet3.py",
+      "bytes": 21921,
+      "sha256": "c3b750d80fc97ff01ad5bb270dfc729579b4e329e0d4a7ef6432514f5acfc1a8",
+      "anchors": [
+        {
+          "line": 41,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 65,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 80,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 110,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 115,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 143,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 156,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 181,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 198,
+          "code": "def forward(self, skip, gate):"
+        },
+        {
+          "line": 214,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 221,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 254,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 264,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 292,
+          "code": "def forward(self):"
+        },
+        {
+          "line": 314,
+          "code": "def forward(self, x, attn_mask=None):  # x: (B,N,C)"
+        },
+        {
+          "line": 358,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 446,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 563,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "lib/models/SJNet3_PointNet.py",
+      "bytes": 22495,
+      "sha256": "76953bbbe356885bf02a913ebcc4485be9c69cc387da7a97aef49e0a4c96ab98",
+      "anchors": [
+        {
+          "line": 41,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 65,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 80,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 110,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 115,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 143,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 156,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 181,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 198,
+          "code": "def forward(self, skip, gate):"
+        },
+        {
+          "line": 214,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 221,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 254,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 264,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 292,
+          "code": "def forward(self):"
+        },
+        {
+          "line": 314,
+          "code": "def forward(self, x, attn_mask=None):  # x: (B,N,C)"
+        },
+        {
+          "line": 358,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 446,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 571,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "lib/models/SJNet3_PointNet_Gated.py",
+      "bytes": 3400,
+      "sha256": "1bba437f87914bfc66c21434df4de2bdccd9eb761b513ebc6ee5b5f91a4c9963",
+      "anchors": [
+        {
+          "line": 42,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "lib/models/SJNet3_PointNet_Gated_Local3.py",
+      "bytes": 2849,
+      "sha256": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+      "anchors": [
+        {
+          "line": 20,
+          "code": "def forward(self, point_base):"
+        },
+        {
+          "line": 30,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "lib/models/SJNet3_PointNet_Gated_Local3_ClassAlpha.py",
+      "bytes": 3153,
+      "sha256": "692c3718ff42842a416a965c9403515f04133d1e3d60fa727640f6699ef6daad",
+      "anchors": [
+        {
+          "line": 44,
+          "code": "def forward(self, point_base):"
+        },
+        {
+          "line": 54,
+          "code": "def forward(self, x, alpha_map=None):"
+        }
+      ]
+    },
+    {
+      "path": "lib/models/SJNet3_PointNet_Gated_Local3_FixedAlpha.py",
+      "bytes": 1123,
+      "sha256": "8ad26d3fba62d8a203b42c30505bb57664a7a0e8c0b3579dbc6cd3aea811cbcc",
+      "anchors": [
+        {
+          "line": 21,
+          "code": "def forward(self, point_base):"
+        }
+      ]
+    },
+    {
+      "path": "lib/models/SJNet3_PointNet_Gated_Local3_SharedSoftAlpha.py",
+      "bytes": 1506,
+      "sha256": "0fd232d64650b21278d1720a1d644e64ad7d7bb9f001c271c524a982106390ce",
+      "anchors": [
+        {
+          "line": 11,
+          "code": "def forward_with_alpha(self, x, alpha=1.2, alpha_map=None):"
+        },
+        {
+          "line": 34,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "lib/models/SJNet3_PointNet_Gated_Local3_TeacherStudent.py",
+      "bytes": 1873,
+      "sha256": "6682ffa46c3c67decd18fa2fa1124849448348fe78928a5ff52ebe489d9c08c2",
+      "anchors": [
+        {
+          "line": 45,
+          "code": "def forward(self, x, student=None):"
+        }
+      ]
+    },
+    {
+      "path": "lib/trainer/trainer_PointNet_BasicRawCopyPaste_E1c.py",
+      "bytes": 3220,
+      "sha256": "3f2fb00cb422bd3756cc0ce2ebd557309785ef86ee764a4d4228726916223295",
+      "anchors": []
+    },
+    {
+      "path": "lib/trainer/trainer_PointNet_RawCopyPaste_E1.py",
+      "bytes": 24475,
+      "sha256": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+      "anchors": [
+        {
+          "line": 71,
+          "code": "def augmentation(result, seed):"
+        },
+        {
+          "line": 140,
+          "code": "self.optimizer = torch.optim.AdamW(self.model.parameters(), lr=arch[\"train\"][\"lr\"],"
+        },
+        {
+          "line": 182,
+          "code": "def set_epoch_weights(self, epoch):"
+        },
+        {
+          "line": 248,
+          "code": "def validate(self):"
+        },
+        {
+          "line": 262,
+          "code": "evaluator.addBatch(original_predictions(outputs[\"logits\"],x[:,:23]), labels)"
+        },
+        {
+          "line": 327,
+          "code": "evaluator.addBatch(predictions, labels)"
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/ioueval.py",
+      "bytes": 5165,
+      "sha256": "c92eae6392fe7ef4b8383a9a17c435dcde11154e3a94535c85f27a0159b6453b",
+      "anchors": [
+        {
+          "line": 61,
+          "code": "def getStats(self):"
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/laserscan_Pointnet.py",
+      "bytes": 6401,
+      "sha256": "ef5c1586bc45ce28585cf8b66f9ccf18dc364afd72586020edfeef552697829a",
+      "anchors": [
+        {
+          "line": 218,
+          "code": "def forward("
+        },
+        {
+          "line": 307,
+          "code": "def forward("
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/laserscan_Polar4.py",
+      "bytes": 12045,
+      "sha256": "9dd03aefd75f8b7b1ad4bcf2df582628e0e9aa98b163948dd6ee545fa03bb11e",
+      "anchors": [
+        {
+          "line": 8,
+          "code": "PRIORITY_MAP[0] = 0 # 無効"
+        },
+        {
+          "line": 18,
+          "code": "PRIORITY_MAP[priority_3_classes] = 3"
+        },
+        {
+          "line": 26,
+          "code": "PRIORITY_MAP[priority_2_classes] = 2"
+        },
+        {
+          "line": 271,
+          "code": "point_priorities = PRIORITY_MAP[self.sem_label.reshape(-1)]"
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/partial_regen_e1g.py",
+      "bytes": 7434,
+      "sha256": "e79da788cba35f499783322a9cf357f01aa249e4a2445072af1670b6ff134509",
+      "anchors": [
+        {
+          "line": 92,
+          "code": "def reconstruct(base, points, packed, paste, encoder, mapping, *, retained=None):"
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/pointnet_c2_recipe_e1.py",
+      "bytes": 9155,
+      "sha256": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def build_scheduler(optimizer, train):"
+        },
+        {
+          "line": 63,
+          "code": "class FocalLoss(nn.Module):"
+        },
+        {
+          "line": 75,
+          "code": "def forward(self, inputs, targets):"
+        },
+        {
+          "line": 116,
+          "code": "def forward(self, x):  # x: (B,1,H,W) float"
+        },
+        {
+          "line": 168,
+          "code": "def _mix_losses(self, outs, labels, boundary_gt, proj_mask,paste_mask=None):"
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/pointnet_copy_paste_e0.py",
+      "bytes": 11078,
+      "sha256": "bd57cfac76c10a7ec2ad3c24bcb95ea1acaf8f070669af388379448621cf9a65",
+      "anchors": [
+        {
+          "line": 57,
+          "code": "order = np.argsort(PRIORITY_MAP[semantic])"
+        },
+        {
+          "line": 119,
+          "code": "priorities = PRIORITY_MAP[semantic]"
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/raw_point_copy_paste_basic_e1c.py",
+      "bytes": 6338,
+      "sha256": "8e52d3a6c5e07a865e0bc4b93cd49a4163b5c36ac95ac000ef9fdbc5e30fdfbd",
+      "anchors": []
+    },
+    {
+      "path": "lib/utils/raw_point_copy_paste_e0b.py",
+      "bytes": 19464,
+      "sha256": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+      "anchors": [
+        {
+          "line": 296,
+          "code": "def deterministic_labels(cells, inverse, packed, learning_map):"
+        },
+        {
+          "line": 300,
+          "code": "score = PRIORITY_MAP[raw].astype(np.int64) * 65536 + raw"
+        },
+        {
+          "line": 376,
+          "code": "def apply_dropout(hybrid, label, paste_mask, keep, *, policy=\"ignore_dropped\"):"
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/raw_point_copy_paste_e0c.py",
+      "bytes": 5215,
+      "sha256": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+      "anchors": []
+    },
+    {
+      "path": "lib/utils/raw_point_copy_paste_e1e.py",
+      "bytes": 9323,
+      "sha256": "0ff75c2244b6c328f6faafa7fb27f1bb8ef7d364e08c71b82e82aa626790482f",
+      "anchors": [
+        {
+          "line": 18,
+          "code": "class CombinedDonors:"
+        },
+        {
+          "line": 68,
+          "code": "def augment(sample, db, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "lib/utils/raw_point_copy_paste_paper_e1d.py",
+      "bytes": 7223,
+      "sha256": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def augment(sample, database, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC/arch_cfg.yaml",
+      "bytes": 2650,
+      "sha256": "9f3aed0276d2d0f27f1022665435c38797515dd68e338ef04d38b1140f5b36ea",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC/log.txt",
+      "bytes": 135713,
+      "sha256": "720ccd40ae4a43b5e20fb9816b9d4f72591d71675404c51a9947b47b17c9151a",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC/tfrecord/events.out.tfevents.1788516524.DESKTOP-0OGA86S",
+      "bytes": 12170,
+      "sha256": "ccc03102ab402fab3637fef35824d5827ff21e67ee92f2975e342bc7acbae6f6",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC/used_files.txt",
+      "bytes": 621,
+      "sha256": "6d498c532623ba1c16f7f16a8be4177d14d01f2fab543e519eeb073ef1d39ed3",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC1_gated70_bs3/arch_cfg.yaml",
+      "bytes": 2744,
+      "sha256": "e760c6c9b5f27b3838556eb99a36d797f2fcd8fe21280ee511b93d88f09753bc",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC1_gated70_bs3/log.txt",
+      "bytes": 156297,
+      "sha256": "47902ccffe3830d7c83ec6874772364e378eb227c5c1f6304b541eb7cacd7eab",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC1_gated70_bs3/tfrecord/events.out.tfevents.1790836031.DESKTOP-0OGA86S",
+      "bytes": 15052,
+      "sha256": "26b5518f730407aa7ac697b3f41bc620761676ab7e16a33429c66a3b0b6064a7",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC1_gated70_bs3/used_files.txt",
+      "bytes": 733,
+      "sha256": "5dc8029d85c8810b98a72ad09391b2bedcc36c0f05881552fd0d33766f1d5ed4",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC1b_gated_lr2e3_bs3/arch_cfg.yaml",
+      "bytes": 3280,
+      "sha256": "0127a9d59283dd4c5e0181e7e96138ddcf9eaf3f7daeee71e5f422af4cb9651f",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC1b_gated_lr2e3_bs3/log.txt",
+      "bytes": 232008,
+      "sha256": "7c815fb04fe4c7be32149fea71768d7f8d119ea91a0e76e7baa13e2cc14925e3",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC1b_gated_lr2e3_bs3/tfrecord/events.out.tfevents.1791179414.DESKTOP-0OGA86S",
+      "bytes": 21755,
+      "sha256": "968ecf10087c33768731f47dbd137e2a28385b6ad45c64998765712a08fb999b",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC1b_gated_lr2e3_bs3/used_files.txt",
+      "bytes": 779,
+      "sha256": "1a5bb3e254a24175c783880867bebd8accadaa45a61bfa7ad1fe3e792684d335",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC2_local3_gated_lr2e3_bs3/arch_cfg.yaml",
+      "bytes": 3709,
+      "sha256": "85db2689b59886c6a66fedfde136e92dba97e41de2163bb4c75f2b281e3dfd5d",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC2_local3_gated_lr2e3_bs3/log.txt",
+      "bytes": 392755,
+      "sha256": "2dc2416b00d2460b0e50b4d7a5ba887b22e2c79071e17cb81c8a4d0d1f0147df",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC2_local3_gated_lr2e3_bs3/tfrecord/events.out.tfevents.1791353668.DESKTOP-0OGA86S",
+      "bytes": 111544,
+      "sha256": "6a795242c7c1fdb615bedeceb85fb13426d420b2f3bfc5cbb43aa411cf32f208",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC2_local3_gated_lr2e3_bs3/used_files.txt",
+      "bytes": 806,
+      "sha256": "7a52735261fa21455464e9ded3769cdd99b5bf24f8ff8e550ad4ab62d672aadf",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC3_local3_alpha_gated_lr2e3_bs3/arch_cfg.yaml",
+      "bytes": 3094,
+      "sha256": "21aaa3206d23183c66aa9bf2902224c8f62b63b5ca5359668cba2a3881ca0fa8",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC3_local3_alpha_gated_lr2e3_bs3/log.txt",
+      "bytes": 447932,
+      "sha256": "359fbc0a82350072b339579b63714f4158bcce22036ed8eca7e911d4039c13ad",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC3_local3_alpha_gated_lr2e3_bs3/tfrecord/events.out.tfevents.1791538416.DESKTOP-0OGA86S",
+      "bytes": 160515,
+      "sha256": "521a32956feb17278bb62599746338a6ee36336c146d924bdf458ad8f17b39b5",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC3_local3_alpha_gated_lr2e3_bs3/used_files.txt",
+      "bytes": 842,
+      "sha256": "d43374c0db55c960b0d26c8816e6fb399473abdb844a290f16082146db6feda2",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC4_local3_spatial_alpha_gated_lr2e3_bs3/arch_cfg.yaml",
+      "bytes": 3901,
+      "sha256": "739981c6a1c494af5286d3d8c85f6df3b725c3e229d71a5392f296fe6621d977",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC4_local3_spatial_alpha_gated_lr2e3_bs3/log.txt",
+      "bytes": 644909,
+      "sha256": "5b28f6233b5390bc31ce26ed7de102cfb7bbe38265e8cfea10f5945594ea37d0",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC4_local3_spatial_alpha_gated_lr2e3_bs3/tfrecord/events.out.tfevents.1791796304.DESKTOP-0OGA86S",
+      "bytes": 269331,
+      "sha256": "2cf8e7f520ee2f885189c0815e3b2b177f9ef211e20e695b1deca201e9b1c0bd",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC4_local3_spatial_alpha_gated_lr2e3_bs3/used_files.txt",
+      "bytes": 889,
+      "sha256": "33987e1fcd6b8ae1c7b0d47b60463c0c63ec84e82bc178533e0c38b389762e53",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs2/arch_cfg.yaml",
+      "bytes": 2649,
+      "sha256": "c266f5bd339b4255f13bbd06d1110144978f083a0457dc2618b4ddb2eb5e0ce3",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs2/log.txt",
+      "bytes": 181577,
+      "sha256": "d3a35879a1926b5bf3073e8db69cbe4fa11d60aa947e8056f41d1fa559697117",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs2/tfrecord/events.out.tfevents.1788762146.DESKTOP-0OGA86S",
+      "bytes": 11066,
+      "sha256": "64bff47b541cc0edf67a528350fdcc7767a4f69c2f294a9e7ab9a76e70d14e4b",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs2/tfrecord/events.out.tfevents.1789042071.DESKTOP-0OGA86S",
+      "bytes": 4088,
+      "sha256": "d41808eaeb196519488e956912135fcc847d4cd0cc0ab7c5ab9f292886d5a5d3",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs2/used_files.txt",
+      "bytes": 731,
+      "sha256": "615248dca0b6ef5ca080b3f6a9d4d4122fdce669fcd577ac409f824328e7eaee",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs3/arch_cfg.yaml",
+      "bytes": 2649,
+      "sha256": "cce10393ee2eb6ed29784a1b5c74752e560746bbae396c3c77564d2e495562e2",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs3/log.txt",
+      "bytes": 600535,
+      "sha256": "6460503cb4f925270054e2e07e66eb04d11c4c2d89bf4142bb2b8fccee4f165f",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs3/tfrecord/events.out.tfevents.1789113610.DESKTOP-0OGA86S",
+      "bytes": 27258,
+      "sha256": "43a337857b9456eddf65acabcf971129202e2aa1884953fbe55bce1d6b8d94ff",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs3/tfrecord/events.out.tfevents.1789548091.DESKTOP-0OGA86S",
+      "bytes": 26536,
+      "sha256": "c43b6e13dc8066dbe01e10b53aac2465aed4527e3278a61f579abcfc405ab8b7",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepC_offcp_bs3/used_files.txt",
+      "bytes": 731,
+      "sha256": "37f55774954211dc332030026cb27d2cba80c7eae53671b1eccaace381b45ada",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1_fixed_alpha_sensitivity/arch_cfg.yaml",
+      "bytes": 1753,
+      "sha256": "e557121dbff378f46464e341343eb6a42f07ac851a4be771c841793208675036",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1_fixed_alpha_sensitivity/log.txt",
+      "bytes": 13284,
+      "sha256": "01fcecc3b951b3d601ee4dcf3d136be61a61d87c97898cab34360d166d75c3ab",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1_fixed_alpha_sensitivity/per_class_iou.csv",
+      "bytes": 2000,
+      "sha256": "ee376fe1198bb5e491ff3e7a8c2060946d6ce55ca00ccdefdd4b3efad3d52e97",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1_fixed_alpha_sensitivity/results.csv",
+      "bytes": 663,
+      "sha256": "20f7991a86e6529bdf13ec01d06d0dae21b56afa759976d01b9d58534ff05aa7",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1_fixed_alpha_sensitivity/results.json",
+      "bytes": 50418,
+      "sha256": "45dd169ceec9f54aae79cc62b42ca1443aaef15fbad75227881b178bc4e1b2b2",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1b_high_alpha_sensitivity/arch_cfg.yaml",
+      "bytes": 1753,
+      "sha256": "e557121dbff378f46464e341343eb6a42f07ac851a4be771c841793208675036",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1b_high_alpha_sensitivity/log.txt",
+      "bytes": 12754,
+      "sha256": "f1df66cb52501d90aa5df9314cf0e7dd40119704c9848002992f03e5035c78b8",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1b_high_alpha_sensitivity/per_class_iou.csv",
+      "bytes": 3435,
+      "sha256": "17183013d3f7684cb88795675bbcf77be83abf972fdddc46104468d6d3f8bbd7",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1b_high_alpha_sensitivity/results.csv",
+      "bytes": 1486,
+      "sha256": "0a4a21e683757576ba8b4d7d70179f5b3fb4ff456d538eb8e95e99a6f32a3626",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD1b_high_alpha_sensitivity/results.json",
+      "bytes": 100800,
+      "sha256": "4085a6323b0a294ce5b67dc447cd47fb0000e63cffb105586360c83072968747",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD2_class_fixed_alpha/arch_cfg.yaml",
+      "bytes": 3709,
+      "sha256": "85db2689b59886c6a66fedfde136e92dba97e41de2163bb4c75f2b281e3dfd5d",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD2_class_fixed_alpha/log.txt",
+      "bytes": 12984,
+      "sha256": "1379945776e7251f8c2f6e34c6c769b4a02cf107b6cc6ccb3edbb0c73fb7dfca",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD2_class_fixed_alpha/per_class_iou.csv",
+      "bytes": 1802,
+      "sha256": "9984d02a400a51c1132ab18c4a30f647e639aad75aaed0190e1dc4677b821ac1",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD2_class_fixed_alpha/results.csv",
+      "bytes": 480,
+      "sha256": "3a9a880577499b5eaff24eb2b0c69489d14aac8745d605d18d77bc3220ddb560",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD2_class_fixed_alpha/results.json",
+      "bytes": 75243,
+      "sha256": "2957d55f1c648a830cd965af13bccfec98308c65dc8e80cde2141989e94b6cf3",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD4_soft_teacher_student_cp0_lr1e4/arch_cfg.yaml",
+      "bytes": 1156,
+      "sha256": "b91419c8f62f07b1b611e9ac9b68b15d830edc6fef766134510bf1e4535b7b4d",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD4_soft_teacher_student_cp0_lr1e4/best_ema_soft.json",
+      "bytes": 7040,
+      "sha256": "d0cd840db7e53c68dca2c7f2d6a941dec2bee19271fb4f73c1f495dce02aac9f",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD4_soft_teacher_student_cp0_lr1e4/results.json",
+      "bytes": 25024,
+      "sha256": "3cf2b7324821e1b6d57aeb56d3e94d87b275d96504cfe3c301781bd9da7a2671",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD5_shared_soft_alpha_scratch_cp0/arch_cfg.yaml",
+      "bytes": 1322,
+      "sha256": "9d049096c30c9faa23c7bd1dbc581eca92eeac2960feb93def7bf3db80e2c003",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepD5_shared_soft_alpha_scratch_cp0/best_validation.json",
+      "bytes": 14341,
+      "sha256": "e3f5e932d777428dea4b3d36bee6797870f27b83b312f33819f4748cbaf69dce",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE0c_database_training_setup/c2_reconstruction_report.md",
+      "bytes": 2631,
+      "sha256": "a672b82e758059ff685ce52578839a382496452a3f11cf93c3bde535af8343cc",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE0c_database_training_setup/historical_trainer_PointNet_Gated_StableLR.py",
+      "bytes": 54230,
+      "sha256": "97518699214ff473a82b797d39fc246b1289c246f773b0635c9487262a8dfec4",
+      "anchors": [
+        {
+          "line": 101,
+          "code": "def validate_config(arch):"
+        },
+        {
+          "line": 125,
+          "code": "def validate_resume_checkpoint(state, arch, data):"
+        },
+        {
+          "line": 137,
+          "code": "def build_scheduler(optimizer, train):"
+        },
+        {
+          "line": 196,
+          "code": "class FocalLoss(nn.Module):"
+        },
+        {
+          "line": 208,
+          "code": "def forward(self, inputs, targets):"
+        },
+        {
+          "line": 253,
+          "code": "def forward(self, x):  # x: (B,1,H,W) float"
+        },
+        {
+          "line": 453,
+          "code": "self.optimizer = build_spatial_alpha_optimizer(self.model, self.ARCH[\"train\"])"
+        },
+        {
+          "line": 461,
+          "code": "self.optimizer = build_alpha_optimizer(self.model, self.ARCH[\"train\"])"
+        },
+        {
+          "line": 470,
+          "code": "self.optimizer = optim.AdamW(self.model.parameters(),"
+        },
+        {
+          "line": 827,
+          "code": "def _mix_losses(self, outs, labels, boundary_gt, proj_mask,paste_mask=None):"
+        },
+        {
+          "line": 958,
+          "code": "evaluator.addBatch(preds, proj_labels)"
+        },
+        {
+          "line": 1035,
+          "code": "def validate(self, val_loader, model, evaluator, class_func):"
+        },
+        {
+          "line": 1129,
+          "code": "evaluator.addBatch(preds, proj_labels)"
+        }
+      ]
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE0c_database_training_setup/raw_copy_paste_integrity.json",
+      "bytes": 282003,
+      "sha256": "722f774e3fa5f46e464ac2035d1ec842a042420b0fbe146c6f57029971802058",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE0c_database_training_setup/reconstruction_report.md",
+      "bytes": 2631,
+      "sha256": "a672b82e758059ff685ce52578839a382496452a3f11cf93c3bde535af8343cc",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1a_raw_matched_cp0/copy_paste_statistics.csv",
+      "bytes": 18465,
+      "sha256": "0a335ee96e5fb1b42255afe46e520906c3c7a2dfda6da721e3a4a786d8972e52",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1a_raw_matched_cp0/dataset_config.yaml",
+      "bytes": 3323,
+      "sha256": "22b485d7f657cff74cf91239a63c779f5c0b5e53fd658ab29ce60b2a3e8021ca",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1a_raw_matched_cp0/metadata.json",
+      "bytes": 7069084,
+      "sha256": "0f398e952b4a335adf3665099e442166921fb6b88dc444e0acf5b1593d6525ca",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1a_raw_matched_cp0/results.json",
+      "bytes": 320,
+      "sha256": "85f2c2e5867218c1bd82af8f26a19ce815619867cd15de217674335a803f091f",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1a_raw_matched_cp0/train_log.txt",
+      "bytes": 130088,
+      "sha256": "f3fbb3ec17f701a04dc5c96d1e4289603c8342db911825ea1db834643a692fab",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1a_raw_matched_cp0/training_config.yaml",
+      "bytes": 1107,
+      "sha256": "485043a968dde39281aa0f7ee39dbc4f438370b1b254a46070fa10baf3fa66e8",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1a_raw_matched_cp0/training_history.json",
+      "bytes": 43813,
+      "sha256": "3bf8c7cbf38a6d5c21a9a26f19933182b53a55349c7d3afd2411c07b4249ce45",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1a_raw_matched_cp0/used_files.txt",
+      "bytes": 7105883,
+      "sha256": "16703f684d6e128cdac83dd9eda2cc0cbb13587aa09149c22ca1e02638915b53",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1b_raw_cp_on/copy_paste_statistics.csv",
+      "bytes": 33785,
+      "sha256": "330dfd2eab4a95ccca3d1f3258c60b4e1dbdcbddd5c623a5000f0a7722ab4b65",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1b_raw_cp_on/dataset_config.yaml",
+      "bytes": 3323,
+      "sha256": "22b485d7f657cff74cf91239a63c779f5c0b5e53fd658ab29ce60b2a3e8021ca",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1b_raw_cp_on/metadata.json",
+      "bytes": 7069082,
+      "sha256": "56f10ffad559f19b37bc0570dcd92b0f0a0f5f647329a810b9f7c4fd8087f4d0",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1b_raw_cp_on/results.json",
+      "bytes": 322,
+      "sha256": "2911bca70758de0de4f72f84df436373ea543cb7bd2e69d7f5d89d90f0ac77e5",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1b_raw_cp_on/train_log.txt",
+      "bytes": 131704,
+      "sha256": "0af5cd96d99bce0591a9e662a700d2d1ebadef1e937ce72423835e82d4ffb24c",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1b_raw_cp_on/training_config.yaml",
+      "bytes": 1106,
+      "sha256": "485b8a58bfa6332a59d5f6cbcd40dfde5a51be2210e4da89796cff69dcfedae8",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1b_raw_cp_on/training_history.json",
+      "bytes": 43915,
+      "sha256": "67dacccb821066b0e3539a8a3de4cd0b1f79774674f97900ba266d0f83cfdad2",
+      "anchors": []
+    },
+    {
+      "path": "log_pointnet/SJNet3_PointNet_stepE1b_raw_cp_on/used_files.txt",
+      "bytes": 7105878,
+      "sha256": "04ef9e9c1850a229342a2724c73bf1a90b211159c219ee811ae81d4c934bfeae",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/basic_cp_epoch_history.json",
+      "bytes": 7236,
+      "sha256": "8d01539818acb261388974ea9d4eb035941ff77746e7f9e8506902ee9b6892bc",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/copy_paste_statistics.csv",
+      "bytes": 25922,
+      "sha256": "8356067af3c789cc97a9e25cdc43268baedf9e921a4d25091780b84296bd67cf",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/dataset_config.yaml",
+      "bytes": 3323,
+      "sha256": "22b485d7f657cff74cf91239a63c779f5c0b5e53fd658ab29ce60b2a3e8021ca",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/metadata.json",
+      "bytes": 7069501,
+      "sha256": "bd65311bf25bbc9d52ff85d56e48b66213821effa432a757ffc9abab6af1c839",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/results.json",
+      "bytes": 321,
+      "sha256": "b090ac3ebf36935b62ae29722eb3cdf7b3d0b9740954f8aeabe753cfc92cd1a0",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/train_log.txt",
+      "bytes": 138120,
+      "sha256": "1a0500c341a5142c94082efa962c9fab1df414f40b402e05818d43dc29a26b69",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/training_config.yaml",
+      "bytes": 1120,
+      "sha256": "99f6548e928c0cf8de30aa248658e25b385138ca4b2c1d3f9abfecd615faa5cf",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/training_history.json",
+      "bytes": 43761,
+      "sha256": "e3032ce8bdcf04db167bd0b258cdfda4b7ba64736f4841870cf07a9278fd435a",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1c_raw_cp_basic3/used_files.txt",
+      "bytes": 6644924,
+      "sha256": "9476e7c3d8b31c951d56511dfb54a08042ff24df469550bec78f6f6c26cea055",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/copy_paste_statistics.csv",
+      "bytes": 28481,
+      "sha256": "52fb705b7947febeb1274874abe2b581eccde4174079d6664a72d28ef53e00da",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/dataset_config.yaml",
+      "bytes": 5663,
+      "sha256": "2db33f6059f459e5012d46d87b383150a39b113fc4fd3f57b7af50ced6641b03",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/metadata.json",
+      "bytes": 7070507,
+      "sha256": "70d2946b3e27f09227019723903313441519a3f36780ea64a4b6affb2f1ea309",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/paper_cp_epoch_history.json",
+      "bytes": 27393,
+      "sha256": "f189f9f886d041b83326bfc5166012329003d2c8114e2eb237ab54310f80e90a",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/results.json",
+      "bytes": 321,
+      "sha256": "29967d73f69bed3b9098fb92272e99b92647b1853845277fb54cc135a01938d3",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/source/compare_pointnet_paper_e1d.py",
+      "bytes": 3475,
+      "sha256": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/source/lib/utils/raw_point_copy_paste_paper_e1d.py",
+      "bytes": 7223,
+      "sha256": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def augment(sample, database, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/source/tests/test_pointnet_paper_e1d.py",
+      "bytes": 5612,
+      "sha256": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/source/train_pointnet_paper_raw_copy_paste_e1d.py",
+      "bytes": 6395,
+      "sha256": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/source/verify_pointnet_paper_e1d.py",
+      "bytes": 7867,
+      "sha256": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/train_log.txt",
+      "bytes": 154981,
+      "sha256": "45efce877f99d553e42a2d18a6c8134c0b86bf068490990cc3fe1003a6275c5f",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/training_config.yaml",
+      "bytes": 1443,
+      "sha256": "bb5e5df3bccf4ee19580b2ccc0f8c9580038bb66cb7fe08dc14460a761949a38",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/training_history.json",
+      "bytes": 43843,
+      "sha256": "9cf5af65ac51ad66bf2a8c2048c6a59b07cf0a811ecff4aa3066030c02d6aacf",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1d_raw_cp_paper3/used_files.txt",
+      "bytes": 35918,
+      "sha256": "064d2fc2409551fc127b473baa17027d658c7fd1c131e79be1d3910cdf39f4cb",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/copy_paste_statistics.csv",
+      "bytes": 34254,
+      "sha256": "11430e71cfc16452047abca6990e4c06053ebe21c4db7503edc98be0a90c0d81",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/dataset_config.yaml",
+      "bytes": 5663,
+      "sha256": "2db33f6059f459e5012d46d87b383150a39b113fc4fd3f57b7af50ced6641b03",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/metadata.json",
+      "bytes": 7074557,
+      "sha256": "18325dc6a83a4745e180f4ef103842d353587d734a8551b4bf0327b53247d5ef",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/paper_cp_epoch_history.json",
+      "bytes": 99833,
+      "sha256": "c72a89c899d42ecee8431956865e40fa35738de5b14d76f6796b2b32e53a6728",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/results.json",
+      "bytes": 321,
+      "sha256": "9a7f2d9ba3c37fbcb67c6fdb5e13439a7082ce0528e2e473486ac9e61307ab85",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/build_donors_e1e.py",
+      "bytes": 11199,
+      "sha256": "08002ec558ed6145071e25f6fd0e15398dc102e1f86fd2b374f0170e5412b9c7",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/compare_pointnet_paper_e1d.py",
+      "bytes": 3475,
+      "sha256": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/generate_point_features.py",
+      "bytes": 23553,
+      "sha256": "f6628e85dc935aad2cb7bc54e959ed843b312e55919e56eb657e76992aef2a2c",
+      "anchors": [
+        {
+          "line": 185,
+          "code": "def validate_feature_shapes("
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py",
+      "bytes": 5043,
+      "sha256": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+      "anchors": [
+        {
+          "line": 38,
+          "code": "def __getitem__(self, index):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/models/SJNet3_PointNet_Gated_Local3.py",
+      "bytes": 2849,
+      "sha256": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+      "anchors": [
+        {
+          "line": 20,
+          "code": "def forward(self, point_base):"
+        },
+        {
+          "line": 30,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/trainer/trainer_PointNet_RawCopyPaste_E1.py",
+      "bytes": 24475,
+      "sha256": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+      "anchors": [
+        {
+          "line": 71,
+          "code": "def augmentation(result, seed):"
+        },
+        {
+          "line": 140,
+          "code": "self.optimizer = torch.optim.AdamW(self.model.parameters(), lr=arch[\"train\"][\"lr\"],"
+        },
+        {
+          "line": 182,
+          "code": "def set_epoch_weights(self, epoch):"
+        },
+        {
+          "line": 248,
+          "code": "def validate(self):"
+        },
+        {
+          "line": 262,
+          "code": "evaluator.addBatch(original_predictions(outputs[\"logits\"],x[:,:23]), labels)"
+        },
+        {
+          "line": 327,
+          "code": "evaluator.addBatch(predictions, labels)"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/utils/laserscan_Pointnet.py",
+      "bytes": 6401,
+      "sha256": "ef5c1586bc45ce28585cf8b66f9ccf18dc364afd72586020edfeef552697829a",
+      "anchors": [
+        {
+          "line": 218,
+          "code": "def forward("
+        },
+        {
+          "line": 307,
+          "code": "def forward("
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/utils/pointnet_c2_recipe_e1.py",
+      "bytes": 9155,
+      "sha256": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def build_scheduler(optimizer, train):"
+        },
+        {
+          "line": 63,
+          "code": "class FocalLoss(nn.Module):"
+        },
+        {
+          "line": 75,
+          "code": "def forward(self, inputs, targets):"
+        },
+        {
+          "line": 116,
+          "code": "def forward(self, x):  # x: (B,1,H,W) float"
+        },
+        {
+          "line": 168,
+          "code": "def _mix_losses(self, outs, labels, boundary_gt, proj_mask,paste_mask=None):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/utils/raw_point_copy_paste_basic_e1c.py",
+      "bytes": 6338,
+      "sha256": "8e52d3a6c5e07a865e0bc4b93cd49a4163b5c36ac95ac000ef9fdbc5e30fdfbd",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/utils/raw_point_copy_paste_e0b.py",
+      "bytes": 19464,
+      "sha256": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+      "anchors": [
+        {
+          "line": 296,
+          "code": "def deterministic_labels(cells, inverse, packed, learning_map):"
+        },
+        {
+          "line": 300,
+          "code": "score = PRIORITY_MAP[raw].astype(np.int64) * 65536 + raw"
+        },
+        {
+          "line": 376,
+          "code": "def apply_dropout(hybrid, label, paste_mask, keep, *, policy=\"ignore_dropped\"):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/utils/raw_point_copy_paste_e0c.py",
+      "bytes": 5215,
+      "sha256": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/utils/raw_point_copy_paste_e1e.py",
+      "bytes": 9323,
+      "sha256": "0ff75c2244b6c328f6faafa7fb27f1bb8ef7d364e08c71b82e82aa626790482f",
+      "anchors": [
+        {
+          "line": 18,
+          "code": "class CombinedDonors:"
+        },
+        {
+          "line": 68,
+          "code": "def augment(sample, db, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/lib/utils/raw_point_copy_paste_paper_e1d.py",
+      "bytes": 7223,
+      "sha256": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def augment(sample, database, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/tests/test_pointnet_e1e.py",
+      "bytes": 4772,
+      "sha256": "ca379a67c45d5ebc474ae5a9b2d9cfc65a5a026f3612f4833ad852c0ef5369bf",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/tests/test_pointnet_paper_e1d.py",
+      "bytes": 5612,
+      "sha256": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/train_pointnet_paper_e1e.py",
+      "bytes": 7283,
+      "sha256": "bfafd56a93bc871e8bfb288c0e38b7d1b0fffcc0c326cface52ccc6550ea1053",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/train_pointnet_paper_raw_copy_paste_e1d.py",
+      "bytes": 6395,
+      "sha256": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/verify_pointnet_e1e.py",
+      "bytes": 10928,
+      "sha256": "98b79a8854dee81d965ded3d7981ef554bd2110e408f98d903b9cd30ea6b0062",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/verify_pointnet_paper_e1d.py",
+      "bytes": 7867,
+      "sha256": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/source/verify_raw_copy_paste_e0c.py",
+      "bytes": 35490,
+      "sha256": "87c2ea1146cab29f97a02c05f86714c0c496960d41635565eee0518b223fcf14",
+      "anchors": [
+        {
+          "line": 67,
+          "code": "priority = PRIORITY_MAP[semantic]"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/train_log.txt",
+      "bytes": 222384,
+      "sha256": "cff2d58a20d7ec0e9d1e9213b4ca001607628ea263a4960938402ab3139499a9",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/training_config.yaml",
+      "bytes": 2002,
+      "sha256": "b1ef7028691e6b7c16d8e94b1c35c8e4c48a5a89316136de0e53b046b5ea8290",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/training_history.json",
+      "bytes": 44288,
+      "sha256": "e63ecc71adb301cbd8c8535bb291bd601d51d251e737016b13dcb6822dbfa64b",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1e_raw_cp_paper3_9class/used_files.txt",
+      "bytes": 35918,
+      "sha256": "c80c160054c14466c008f94d314948dddb9998eb7e2cf2567f3b51921e0ab8a4",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/copy_paste_statistics.csv",
+      "bytes": 49305,
+      "sha256": "1967842ccecd82267b41e11f36f14bfe95688bada4fd16fe72e661302ef31dd2",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/dataset_config.yaml",
+      "bytes": 5663,
+      "sha256": "2db33f6059f459e5012d46d87b383150a39b113fc4fd3f57b7af50ced6641b03",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/donor_coverage_by_epoch.csv",
+      "bytes": 64224,
+      "sha256": "30ac7ec55eaf83adfec3fc8966ae97abe2c9d04f801e38dbf25762e3276b04b1",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/donor_coverage_cumulative.csv",
+      "bytes": 69229,
+      "sha256": "13970959416acd1e5549c3f5495198210c375a2be2a76393e184a0447189bae0",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/donor_usage_counts.csv",
+      "bytes": 651056,
+      "sha256": "d36074a6504e6f8c4798b777b74116aa7765c8c439b736a11bad1e2b258ac8ff",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/metadata.json",
+      "bytes": 7076834,
+      "sha256": "9e6106c353ab47e0db7324187ce378e9f5f7716c0453cfe8460fbe68b05445f3",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/results.json",
+      "bytes": 940,
+      "sha256": "a1213a77161b054dadf38d260372b10c04279fb8bd0eeec89a544a5263b80fa1",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/build_donors_e1e.py",
+      "bytes": 11199,
+      "sha256": "08002ec558ed6145071e25f6fd0e15398dc102e1f86fd2b374f0170e5412b9c7",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/compare_pointnet_paper_e1d.py",
+      "bytes": 3475,
+      "sha256": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/evaluate_pointnet_fixed_alpha_sensitivity.py",
+      "bytes": 30012,
+      "sha256": "50c1f8cbaf576773b9880341a47208a6052c28fb06522977e99028646d77b58d",
+      "anchors": [
+        {
+          "line": 82,
+          "code": "def original_predictions(logits, features):"
+        },
+        {
+          "line": 235,
+          "code": "evaluator.addBatch(predictions, labels)"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/generate_point_features.py",
+      "bytes": 23553,
+      "sha256": "f6628e85dc935aad2cb7bc54e959ed843b312e55919e56eb657e76992aef2a2c",
+      "anchors": [
+        {
+          "line": 185,
+          "code": "def validate_feature_shapes("
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/dataset/Parser_PointNet.py",
+      "bytes": 6984,
+      "sha256": "08ec27152c28171ededdb84f8a7cde16e43c5197f0af4482fc27f7f4525cf055",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/dataset/SemanticKitti_PointNet.py",
+      "bytes": 21647,
+      "sha256": "c1f1b2e59de05cfdafb301cd16a7ea8ea8180f7c53b64d115614bd92770bebce",
+      "anchors": [
+        {
+          "line": 439,
+          "code": "def __getitem__(self, index):"
+        },
+        {
+          "line": 532,
+          "code": "drop_mask = (torch.rand(proj_tensor.shape[1:]) > 0.10).unsqueeze(0).float()"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py",
+      "bytes": 5043,
+      "sha256": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+      "anchors": [
+        {
+          "line": 38,
+          "code": "def __getitem__(self, index):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/losses/Lovasz_Softmax.py",
+      "bytes": 4924,
+      "sha256": "809d04a6929609f9e434da5fd3c9318ce4666bf8cc035ff464127cdf84d52a84",
+      "anchors": [
+        {
+          "line": 146,
+          "code": "def forward(self, probas, labels):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/losses/__init__.py",
+      "bytes": 78,
+      "sha256": "365a2f9c9d1361c959662d1d7d461ec657fe4f78da4a459b0ff8fd00961da3a0",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/models/SJNet3_PointNet.py",
+      "bytes": 22495,
+      "sha256": "76953bbbe356885bf02a913ebcc4485be9c69cc387da7a97aef49e0a4c96ab98",
+      "anchors": [
+        {
+          "line": 41,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 65,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 80,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 110,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 115,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 143,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 156,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 181,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 198,
+          "code": "def forward(self, skip, gate):"
+        },
+        {
+          "line": 214,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 221,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 254,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 264,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 292,
+          "code": "def forward(self):"
+        },
+        {
+          "line": 314,
+          "code": "def forward(self, x, attn_mask=None):  # x: (B,N,C)"
+        },
+        {
+          "line": 358,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 446,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 571,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/models/SJNet3_PointNet_Gated.py",
+      "bytes": 3400,
+      "sha256": "1bba437f87914bfc66c21434df4de2bdccd9eb761b513ebc6ee5b5f91a4c9963",
+      "anchors": [
+        {
+          "line": 42,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/models/SJNet3_PointNet_Gated_Local3.py",
+      "bytes": 2849,
+      "sha256": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+      "anchors": [
+        {
+          "line": 20,
+          "code": "def forward(self, point_base):"
+        },
+        {
+          "line": 30,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/models/SJNet3_PointNet_Gated_Local3_ClassAlpha.py",
+      "bytes": 3153,
+      "sha256": "692c3718ff42842a416a965c9403515f04133d1e3d60fa727640f6699ef6daad",
+      "anchors": [
+        {
+          "line": 44,
+          "code": "def forward(self, point_base):"
+        },
+        {
+          "line": 54,
+          "code": "def forward(self, x, alpha_map=None):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/trainer/trainer_PointNet_RawCopyPaste_E1.py",
+      "bytes": 24475,
+      "sha256": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+      "anchors": [
+        {
+          "line": 71,
+          "code": "def augmentation(result, seed):"
+        },
+        {
+          "line": 140,
+          "code": "self.optimizer = torch.optim.AdamW(self.model.parameters(), lr=arch[\"train\"][\"lr\"],"
+        },
+        {
+          "line": 182,
+          "code": "def set_epoch_weights(self, epoch):"
+        },
+        {
+          "line": 248,
+          "code": "def validate(self):"
+        },
+        {
+          "line": 262,
+          "code": "evaluator.addBatch(original_predictions(outputs[\"logits\"],x[:,:23]), labels)"
+        },
+        {
+          "line": 327,
+          "code": "evaluator.addBatch(predictions, labels)"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/donor_coverage_e1f.py",
+      "bytes": 4982,
+      "sha256": "a08e13915006c263cd4385edb0c357083a67e33c3bfa854c1aaa89acb424e5ce",
+      "anchors": [
+        {
+          "line": 24,
+          "code": "def __getitem__(self, index):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/ioueval.py",
+      "bytes": 5165,
+      "sha256": "c92eae6392fe7ef4b8383a9a17c435dcde11154e3a94535c85f27a0159b6453b",
+      "anchors": [
+        {
+          "line": 61,
+          "code": "def getStats(self):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/laserscan_Pointnet.py",
+      "bytes": 6401,
+      "sha256": "ef5c1586bc45ce28585cf8b66f9ccf18dc364afd72586020edfeef552697829a",
+      "anchors": [
+        {
+          "line": 218,
+          "code": "def forward("
+        },
+        {
+          "line": 307,
+          "code": "def forward("
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/pointnet_c2_recipe_e1.py",
+      "bytes": 9155,
+      "sha256": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def build_scheduler(optimizer, train):"
+        },
+        {
+          "line": 63,
+          "code": "class FocalLoss(nn.Module):"
+        },
+        {
+          "line": 75,
+          "code": "def forward(self, inputs, targets):"
+        },
+        {
+          "line": 116,
+          "code": "def forward(self, x):  # x: (B,1,H,W) float"
+        },
+        {
+          "line": 168,
+          "code": "def _mix_losses(self, outs, labels, boundary_gt, proj_mask,paste_mask=None):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/pointnet_copy_paste_e0.py",
+      "bytes": 11078,
+      "sha256": "bd57cfac76c10a7ec2ad3c24bcb95ea1acaf8f070669af388379448621cf9a65",
+      "anchors": [
+        {
+          "line": 57,
+          "code": "order = np.argsort(PRIORITY_MAP[semantic])"
+        },
+        {
+          "line": 119,
+          "code": "priorities = PRIORITY_MAP[semantic]"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/raw_point_copy_paste_basic_e1c.py",
+      "bytes": 6338,
+      "sha256": "8e52d3a6c5e07a865e0bc4b93cd49a4163b5c36ac95ac000ef9fdbc5e30fdfbd",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/raw_point_copy_paste_e0b.py",
+      "bytes": 19464,
+      "sha256": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+      "anchors": [
+        {
+          "line": 296,
+          "code": "def deterministic_labels(cells, inverse, packed, learning_map):"
+        },
+        {
+          "line": 300,
+          "code": "score = PRIORITY_MAP[raw].astype(np.int64) * 65536 + raw"
+        },
+        {
+          "line": 376,
+          "code": "def apply_dropout(hybrid, label, paste_mask, keep, *, policy=\"ignore_dropped\"):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/raw_point_copy_paste_e0c.py",
+      "bytes": 5215,
+      "sha256": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/raw_point_copy_paste_e1e.py",
+      "bytes": 9323,
+      "sha256": "0ff75c2244b6c328f6faafa7fb27f1bb8ef7d364e08c71b82e82aa626790482f",
+      "anchors": [
+        {
+          "line": 18,
+          "code": "class CombinedDonors:"
+        },
+        {
+          "line": 68,
+          "code": "def augment(sample, db, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/lib/utils/raw_point_copy_paste_paper_e1d.py",
+      "bytes": 7223,
+      "sha256": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def augment(sample, database, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/tests/test_pointnet_e1e.py",
+      "bytes": 4772,
+      "sha256": "ca379a67c45d5ebc474ae5a9b2d9cfc65a5a026f3612f4833ad852c0ef5369bf",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/tests/test_pointnet_e1f.py",
+      "bytes": 2915,
+      "sha256": "3d10df12f9bd31c5bb7467cf87480377f850e1111d26f868c62ffa34aacc9384",
+      "anchors": [
+        {
+          "line": 22,
+          "code": "def __getitem__(self,i):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/tests/test_pointnet_paper_e1d.py",
+      "bytes": 5612,
+      "sha256": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/train_pointnet_paper_e1e.py",
+      "bytes": 7283,
+      "sha256": "bfafd56a93bc871e8bfb288c0e38b7d1b0fffcc0c326cface52ccc6550ea1053",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/train_pointnet_paper_e1f.py",
+      "bytes": 14102,
+      "sha256": "282fc54ac377474393c8833becebca27e32c8276dbc9442109190f4dc5a6fbe0",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/train_pointnet_paper_raw_copy_paste_e1d.py",
+      "bytes": 6395,
+      "sha256": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/verify_pointnet_e1e.py",
+      "bytes": 10928,
+      "sha256": "98b79a8854dee81d965ded3d7981ef554bd2110e408f98d903b9cd30ea6b0062",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/verify_pointnet_e1f.py",
+      "bytes": 7658,
+      "sha256": "c06ecfdd2116ac21f1bf5d71a1f486147f2e504237435d415625c0a4805f363d",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/verify_pointnet_paper_e1d.py",
+      "bytes": 7867,
+      "sha256": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/source/verify_raw_copy_paste_e0c.py",
+      "bytes": 35490,
+      "sha256": "87c2ea1146cab29f97a02c05f86714c0c496960d41635565eee0518b223fcf14",
+      "anchors": [
+        {
+          "line": 67,
+          "code": "priority = PRIORITY_MAP[semantic]"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/train_log.txt",
+      "bytes": 161343,
+      "sha256": "aeb70eb9dadd18d7532fb3edb6a86b6c8972be754fcaf5210d9e1a03c8990eb6",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/training_config.yaml",
+      "bytes": 2004,
+      "sha256": "60eb600566de34e068a5d7d80800b4b7a9672a18b6f8ffceabb1cf0f15eee2c1",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/training_history.json",
+      "bytes": 51073,
+      "sha256": "176b8f6b2a4e66595cc41c4db3bc6f3f021c407ea91dc1c90ca9d2378cd1aabc",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1f_raw_cp_100epochs_coverage/used_files.txt",
+      "bytes": 1929,
+      "sha256": "9b57c7ca29feb370176cb6418f8f7e2ad77d6228b6da9c291e18574ff2164378",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/amp_events.jsonl",
+      "bytes": 110274,
+      "sha256": "5c35712736424acf3d7c33b0406887d7697840b2171b3588421c5db0713d463d",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/copy_paste_statistics.csv",
+      "bytes": 25932,
+      "sha256": "09eaba147aa4cf012e43ca2dd98a37df55b7adfa2baad0c6b628fd87754e4d41",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/dataset_config.yaml",
+      "bytes": 3323,
+      "sha256": "22b485d7f657cff74cf91239a63c779f5c0b5e53fd658ab29ce60b2a3e8021ca",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/donor_coverage_by_epoch.csv",
+      "bytes": 33682,
+      "sha256": "23f983ece90fbf064c45bc4470162ba463fecc183e7c6232de948e6c381575b1",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/donor_coverage_cumulative.csv",
+      "bytes": 35725,
+      "sha256": "ddd26b15a13bdf826e229f471d2ca3d6c6c89b20885eaf46b51ec46f8051b534",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/donor_usage_counts.csv",
+      "bytes": 644154,
+      "sha256": "3c15874ed13f4193ba67a53f687c93fc453582089649e9a125fb551755fc28e4",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/metadata.json",
+      "bytes": 7077614,
+      "sha256": "ccdb91e0ef7c6ecbc2a68de1538d88a5dce11a395829eea0d87dfe628c80d2cd",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/results.json",
+      "bytes": 301,
+      "sha256": "7bb00273cf86ca69b34c2674d48f816e759c9e4eb038bace84347129c2d1d2fd",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/build_donors_e1e.py",
+      "bytes": 11199,
+      "sha256": "08002ec558ed6145071e25f6fd0e15398dc102e1f86fd2b374f0170e5412b9c7",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/compare_pointnet_paper_e1d.py",
+      "bytes": 3475,
+      "sha256": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/evaluate_pointnet_fixed_alpha_sensitivity.py",
+      "bytes": 30012,
+      "sha256": "50c1f8cbaf576773b9880341a47208a6052c28fb06522977e99028646d77b58d",
+      "anchors": [
+        {
+          "line": 82,
+          "code": "def original_predictions(logits, features):"
+        },
+        {
+          "line": 235,
+          "code": "evaluator.addBatch(predictions, labels)"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/generate_point_features.py",
+      "bytes": 23553,
+      "sha256": "f6628e85dc935aad2cb7bc54e959ed843b312e55919e56eb657e76992aef2a2c",
+      "anchors": [
+        {
+          "line": 185,
+          "code": "def validate_feature_shapes("
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/dataset/Parser_PointNet.py",
+      "bytes": 6984,
+      "sha256": "08ec27152c28171ededdb84f8a7cde16e43c5197f0af4482fc27f7f4525cf055",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/dataset/SemanticKitti_PointNet.py",
+      "bytes": 21647,
+      "sha256": "c1f1b2e59de05cfdafb301cd16a7ea8ea8180f7c53b64d115614bd92770bebce",
+      "anchors": [
+        {
+          "line": 439,
+          "code": "def __getitem__(self, index):"
+        },
+        {
+          "line": 532,
+          "code": "drop_mask = (torch.rand(proj_tensor.shape[1:]) > 0.10).unsqueeze(0).float()"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py",
+      "bytes": 5043,
+      "sha256": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+      "anchors": [
+        {
+          "line": 38,
+          "code": "def __getitem__(self, index):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/losses/Lovasz_Softmax.py",
+      "bytes": 4924,
+      "sha256": "809d04a6929609f9e434da5fd3c9318ce4666bf8cc035ff464127cdf84d52a84",
+      "anchors": [
+        {
+          "line": 146,
+          "code": "def forward(self, probas, labels):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/losses/__init__.py",
+      "bytes": 78,
+      "sha256": "365a2f9c9d1361c959662d1d7d461ec657fe4f78da4a459b0ff8fd00961da3a0",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/models/SJNet3_PointNet.py",
+      "bytes": 22495,
+      "sha256": "76953bbbe356885bf02a913ebcc4485be9c69cc387da7a97aef49e0a4c96ab98",
+      "anchors": [
+        {
+          "line": 41,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 65,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 80,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 110,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 115,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 143,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 156,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 181,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 198,
+          "code": "def forward(self, skip, gate):"
+        },
+        {
+          "line": 214,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 221,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 254,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 264,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 292,
+          "code": "def forward(self):"
+        },
+        {
+          "line": 314,
+          "code": "def forward(self, x, attn_mask=None):  # x: (B,N,C)"
+        },
+        {
+          "line": 358,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 446,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 571,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/models/SJNet3_PointNet_Gated.py",
+      "bytes": 3400,
+      "sha256": "1bba437f87914bfc66c21434df4de2bdccd9eb761b513ebc6ee5b5f91a4c9963",
+      "anchors": [
+        {
+          "line": 42,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/models/SJNet3_PointNet_Gated_Local3.py",
+      "bytes": 2849,
+      "sha256": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+      "anchors": [
+        {
+          "line": 20,
+          "code": "def forward(self, point_base):"
+        },
+        {
+          "line": 30,
+          "code": "def forward(self, x):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/models/SJNet3_PointNet_Gated_Local3_ClassAlpha.py",
+      "bytes": 3153,
+      "sha256": "692c3718ff42842a416a965c9403515f04133d1e3d60fa727640f6699ef6daad",
+      "anchors": [
+        {
+          "line": 44,
+          "code": "def forward(self, point_base):"
+        },
+        {
+          "line": 54,
+          "code": "def forward(self, x, alpha_map=None):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/trainer/trainer_PointNet_RawCopyPaste_E1.py",
+      "bytes": 24475,
+      "sha256": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+      "anchors": [
+        {
+          "line": 71,
+          "code": "def augmentation(result, seed):"
+        },
+        {
+          "line": 140,
+          "code": "self.optimizer = torch.optim.AdamW(self.model.parameters(), lr=arch[\"train\"][\"lr\"],"
+        },
+        {
+          "line": 182,
+          "code": "def set_epoch_weights(self, epoch):"
+        },
+        {
+          "line": 248,
+          "code": "def validate(self):"
+        },
+        {
+          "line": 262,
+          "code": "evaluator.addBatch(original_predictions(outputs[\"logits\"],x[:,:23]), labels)"
+        },
+        {
+          "line": 327,
+          "code": "evaluator.addBatch(predictions, labels)"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/donor_coverage_e1f.py",
+      "bytes": 4982,
+      "sha256": "a08e13915006c263cd4385edb0c357083a67e33c3bfa854c1aaa89acb424e5ce",
+      "anchors": [
+        {
+          "line": 24,
+          "code": "def __getitem__(self, index):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/ioueval.py",
+      "bytes": 5165,
+      "sha256": "c92eae6392fe7ef4b8383a9a17c435dcde11154e3a94535c85f27a0159b6453b",
+      "anchors": [
+        {
+          "line": 61,
+          "code": "def getStats(self):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/laserscan_Pointnet.py",
+      "bytes": 6401,
+      "sha256": "ef5c1586bc45ce28585cf8b66f9ccf18dc364afd72586020edfeef552697829a",
+      "anchors": [
+        {
+          "line": 218,
+          "code": "def forward("
+        },
+        {
+          "line": 307,
+          "code": "def forward("
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/partial_regen_e1g.py",
+      "bytes": 7434,
+      "sha256": "e79da788cba35f499783322a9cf357f01aa249e4a2445072af1670b6ff134509",
+      "anchors": [
+        {
+          "line": 92,
+          "code": "def reconstruct(base, points, packed, paste, encoder, mapping, *, retained=None):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/pointnet_c2_recipe_e1.py",
+      "bytes": 9155,
+      "sha256": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def build_scheduler(optimizer, train):"
+        },
+        {
+          "line": 63,
+          "code": "class FocalLoss(nn.Module):"
+        },
+        {
+          "line": 75,
+          "code": "def forward(self, inputs, targets):"
+        },
+        {
+          "line": 116,
+          "code": "def forward(self, x):  # x: (B,1,H,W) float"
+        },
+        {
+          "line": 168,
+          "code": "def _mix_losses(self, outs, labels, boundary_gt, proj_mask,paste_mask=None):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/pointnet_copy_paste_e0.py",
+      "bytes": 11078,
+      "sha256": "bd57cfac76c10a7ec2ad3c24bcb95ea1acaf8f070669af388379448621cf9a65",
+      "anchors": [
+        {
+          "line": 57,
+          "code": "order = np.argsort(PRIORITY_MAP[semantic])"
+        },
+        {
+          "line": 119,
+          "code": "priorities = PRIORITY_MAP[semantic]"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/raw_point_copy_paste_basic_e1c.py",
+      "bytes": 6338,
+      "sha256": "8e52d3a6c5e07a865e0bc4b93cd49a4163b5c36ac95ac000ef9fdbc5e30fdfbd",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/raw_point_copy_paste_e0b.py",
+      "bytes": 19464,
+      "sha256": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+      "anchors": [
+        {
+          "line": 296,
+          "code": "def deterministic_labels(cells, inverse, packed, learning_map):"
+        },
+        {
+          "line": 300,
+          "code": "score = PRIORITY_MAP[raw].astype(np.int64) * 65536 + raw"
+        },
+        {
+          "line": 376,
+          "code": "def apply_dropout(hybrid, label, paste_mask, keep, *, policy=\"ignore_dropped\"):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/raw_point_copy_paste_e0c.py",
+      "bytes": 5215,
+      "sha256": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/raw_point_copy_paste_e1e.py",
+      "bytes": 9323,
+      "sha256": "0ff75c2244b6c328f6faafa7fb27f1bb8ef7d364e08c71b82e82aa626790482f",
+      "anchors": [
+        {
+          "line": 18,
+          "code": "class CombinedDonors:"
+        },
+        {
+          "line": 68,
+          "code": "def augment(sample, db, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/lib/utils/raw_point_copy_paste_paper_e1d.py",
+      "bytes": 7223,
+      "sha256": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+      "anchors": [
+        {
+          "line": 50,
+          "code": "def augment(sample, database, mapping, cp, device):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/resume_pointnet_e1f_amp.py",
+      "bytes": 5928,
+      "sha256": "19d7f81a97558b4135aa2d1d646cd4c64d10889c70be6e73b421cb4298970f3c",
+      "anchors": [
+        {
+          "line": 30,
+          "code": "def arm(self, diagnostic):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/tests/test_pointnet_e1e.py",
+      "bytes": 4772,
+      "sha256": "ca379a67c45d5ebc474ae5a9b2d9cfc65a5a026f3612f4833ad852c0ef5369bf",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/tests/test_pointnet_e1f.py",
+      "bytes": 2915,
+      "sha256": "3d10df12f9bd31c5bb7467cf87480377f850e1111d26f868c62ffa34aacc9384",
+      "anchors": [
+        {
+          "line": 22,
+          "code": "def __getitem__(self,i):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/tests/test_pointnet_paper_e1d.py",
+      "bytes": 5612,
+      "sha256": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/train_pointnet_e1g.py",
+      "bytes": 13182,
+      "sha256": "3c1800075b427d98d3106692e4a564c8f24ff1916228b5c645117ea1fb77848a",
+      "anchors": [
+        {
+          "line": 49,
+          "code": "self.scaler=torch.amp.GradScaler(\"cuda\",init_scale=65536.,growth_interval=2_000_000_000)"
+        },
+        {
+          "line": 56,
+          "code": "def set_epoch_weights(self,epoch):"
+        },
+        {
+          "line": 68,
+          "code": "def _mix_losses(self,outs,labels,boundary_gt,proj_mask,paste_mask=None):"
+        },
+        {
+          "line": 88,
+          "code": "def validate(self):"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/train_pointnet_paper_e1e.py",
+      "bytes": 7283,
+      "sha256": "bfafd56a93bc871e8bfb288c0e38b7d1b0fffcc0c326cface52ccc6550ea1053",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/train_pointnet_paper_e1f.py",
+      "bytes": 14102,
+      "sha256": "282fc54ac377474393c8833becebca27e32c8276dbc9442109190f4dc5a6fbe0",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/train_pointnet_paper_raw_copy_paste_e1d.py",
+      "bytes": 6395,
+      "sha256": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/verify_pointnet_e1e.py",
+      "bytes": 10928,
+      "sha256": "98b79a8854dee81d965ded3d7981ef554bd2110e408f98d903b9cd30ea6b0062",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/verify_pointnet_e1f.py",
+      "bytes": 7658,
+      "sha256": "c06ecfdd2116ac21f1bf5d71a1f486147f2e504237435d415625c0a4805f363d",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/verify_pointnet_e1g.py",
+      "bytes": 16949,
+      "sha256": "432eff3059cdba170c52273d8ddeab12199713ad5e00e00c02084c6a82c8aeba",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/verify_pointnet_paper_e1d.py",
+      "bytes": 7867,
+      "sha256": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/source/verify_raw_copy_paste_e0c.py",
+      "bytes": 35490,
+      "sha256": "87c2ea1146cab29f97a02c05f86714c0c496960d41635565eee0518b223fcf14",
+      "anchors": [
+        {
+          "line": 67,
+          "code": "priority = PRIORITY_MAP[semantic]"
+        }
+      ]
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/train_log.txt",
+      "bytes": 211440,
+      "sha256": "67c606b4d1d2f92a26f267651c2d4e76ad4619ea6f571436def13200040c031d",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/training_config.yaml",
+      "bytes": 2086,
+      "sha256": "38e420b73b3855a2c08f5c1a058784bf354ea239cc8d37beb1bbfb8420fd54ec",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/training_history.json",
+      "bytes": 66882,
+      "sha256": "9c55baa32314c83b79ced74af26160bf0af1c4d318e78f16141229c7cbfd0ed4",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/used_files.txt",
+      "bytes": 223,
+      "sha256": "7b58e9578a4350eaae4796965352e9efa397395d82016503005d30f49b00f5d8",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_PointNet_stepE1g_partial_regen_aux_decay/verification.json",
+      "bytes": 35518,
+      "sha256": "99f4eacded4e6830587ad6070866c7b532f9185aa40fd242e63153099d7e17ca",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_step4.5_v2/arch_cfg.yaml",
+      "bytes": 2536,
+      "sha256": "726b4fc000f580a88bc7b195237f26243e6142aa3912b29d8a9665c5dd08559e",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_step4.5_v2/data_cfg.yaml",
+      "bytes": 5643,
+      "sha256": "435617a957e62f8a73aaa39d5297b9b0982244ef3a3253c64a592ad1b3d1b66e",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_step4.5_v2/log.txt",
+      "bytes": 333259,
+      "sha256": "eb49d72870404598bba2a2a3a9c838e4d2050548a00475727fa4fec1df878622",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_step4.5_v2/tfrecord/events.out.tfevents.1784168511.DESKTOP-0OGA86S",
+      "bytes": 33146,
+      "sha256": "2d4146fd529bc06c8d0c87871ac1cd7ded1d89e97922b2e662bcbdd50be31476",
+      "anchors": []
+    },
+    {
+      "path": "logs/SJNet3_step4.5_v2/used_files.txt",
+      "bytes": 486,
+      "sha256": "47f38543a28643c2c9e510b5d8031c7bc8843be1ded4257ac0598e4a85db4aeb",
+      "anchors": []
+    },
+    {
+      "path": "point_encoder_runs/best_point_encoder.pth",
+      "bytes": 28341,
+      "sha256": "98d3ebe4c120b1cc44b3e830cece8d2f4fd3f2401a40a1fb558e811bea161e97",
+      "anchors": []
+    },
+    {
+      "path": "point_encoder_runs/best_point_pretrain_full.pth",
+      "bytes": 89901,
+      "sha256": "15cf8f56e3c92bcee37fd8b048284ffe22c5ad8c013f67a2a96622921bbbc2ab",
+      "anchors": []
+    },
+    {
+      "path": "resume_pointnet_e1f_amp.py",
+      "bytes": 5928,
+      "sha256": "19d7f81a97558b4135aa2d1d646cd4c64d10889c70be6e73b421cb4298970f3c",
+      "anchors": [
+        {
+          "line": 30,
+          "code": "def arm(self, diagnostic):"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_pointnet_e1e.py",
+      "bytes": 4772,
+      "sha256": "ca379a67c45d5ebc474ae5a9b2d9cfc65a5a026f3612f4833ad852c0ef5369bf",
+      "anchors": []
+    },
+    {
+      "path": "tests/test_pointnet_paper_e1d.py",
+      "bytes": 5612,
+      "sha256": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+      "anchors": []
+    },
+    {
+      "path": "train_point_encoder.py",
+      "bytes": 47464,
+      "sha256": "4f0f31790f44b261a484573e98f309c92b2d83280e139f62a3adb6367fdcada3",
+      "anchors": [
+        {
+          "line": 252,
+          "code": "def __getitem__(self, index):"
+        },
+        {
+          "line": 757,
+          "code": "def validate("
+        },
+        {
+          "line": 1078,
+          "code": "\"--cell_sampling\","
+        },
+        {
+          "line": 1092,
+          "code": "\"--cell_sampling_seed\","
+        }
+      ]
+    },
+    {
+      "path": "train_pointnet_basic_raw_copy_paste_e1c.py",
+      "bytes": 7681,
+      "sha256": "d45534966e0f44d9f1e242fd3eabe5bf6939b071d219cdf082afccd5596af5b3",
+      "anchors": []
+    },
+    {
+      "path": "train_pointnet_e1g.py",
+      "bytes": 13182,
+      "sha256": "3c1800075b427d98d3106692e4a564c8f24ff1916228b5c645117ea1fb77848a",
+      "anchors": [
+        {
+          "line": 49,
+          "code": "self.scaler=torch.amp.GradScaler(\"cuda\",init_scale=65536.,growth_interval=2_000_000_000)"
+        },
+        {
+          "line": 56,
+          "code": "def set_epoch_weights(self,epoch):"
+        },
+        {
+          "line": 68,
+          "code": "def _mix_losses(self,outs,labels,boundary_gt,proj_mask,paste_mask=None):"
+        },
+        {
+          "line": 88,
+          "code": "def validate(self):"
+        }
+      ]
+    },
+    {
+      "path": "train_pointnet_paper_e1e.py",
+      "bytes": 7283,
+      "sha256": "bfafd56a93bc871e8bfb288c0e38b7d1b0fffcc0c326cface52ccc6550ea1053",
+      "anchors": []
+    },
+    {
+      "path": "train_pointnet_paper_e1f.py",
+      "bytes": 14102,
+      "sha256": "282fc54ac377474393c8833becebca27e32c8276dbc9442109190f4dc5a6fbe0",
+      "anchors": []
+    },
+    {
+      "path": "train_pointnet_paper_raw_copy_paste_e1d.py",
+      "bytes": 6395,
+      "sha256": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+      "anchors": []
+    },
+    {
+      "path": "verify_pointnet_e1e.py",
+      "bytes": 10928,
+      "sha256": "98b79a8854dee81d965ded3d7981ef554bd2110e408f98d903b9cd30ea6b0062",
+      "anchors": []
+    },
+    {
+      "path": "verify_pointnet_paper_e1d.py",
+      "bytes": 7867,
+      "sha256": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+      "anchors": []
+    },
+    {
+      "path": "verify_raw_copy_paste_e0c.py",
+      "bytes": 35490,
+      "sha256": "87c2ea1146cab29f97a02c05f86714c0c496960d41635565eee0518b223fcf14",
+      "anchors": [
+        {
+          "line": 67,
+          "code": "priority = PRIORITY_MAP[semantic]"
+        }
+      ]
+    },
+    {
+      "path": "c873d608:lib/trainer.py",
+      "bytes": 29783,
+      "sha256": "dfc1319dd463b72a07c823b29d07115077763db10fffff1ddb417764466068dc",
+      "anchors": [
+        {
+          "line": 36,
+          "code": "class FocalLoss(nn.Module):"
+        },
+        {
+          "line": 48,
+          "code": "def forward(self, inputs, targets):"
+        },
+        {
+          "line": 93,
+          "code": "def forward(self, x):  # x: (B,1,H,W) float"
+        },
+        {
+          "line": 266,
+          "code": "self.optimizer = optim.AdamW(self.model.parameters(),"
+        },
+        {
+          "line": 482,
+          "code": "def _mix_losses(self, outs, labels, boundary_gt, proj_mask,paste_mask=None):"
+        },
+        {
+          "line": 605,
+          "code": "evaluator.addBatch(preds, proj_labels)"
+        },
+        {
+          "line": 678,
+          "code": "def validate(self, val_loader, model, evaluator, class_func):"
+        },
+        {
+          "line": 726,
+          "code": "evaluator.addBatch(preds, proj_labels)"
+        }
+      ],
+      "same_as_worktree": true
+    },
+    {
+      "path": "c873d608:lib/models/SJNet3.py",
+      "bytes": 21921,
+      "sha256": "c3b750d80fc97ff01ad5bb270dfc729579b4e329e0d4a7ef6432514f5acfc1a8",
+      "anchors": [
+        {
+          "line": 41,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 65,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 80,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 110,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 115,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 143,
+          "code": "def forward(self, x, mask=None):"
+        },
+        {
+          "line": 156,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 181,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 198,
+          "code": "def forward(self, skip, gate):"
+        },
+        {
+          "line": 214,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 221,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 254,
+          "code": "def forward(self, x, skip):"
+        },
+        {
+          "line": 264,
+          "code": "x = self.drop(x)"
+        },
+        {
+          "line": 292,
+          "code": "def forward(self):"
+        },
+        {
+          "line": 314,
+          "code": "def forward(self, x, attn_mask=None):  # x: (B,N,C)"
+        },
+        {
+          "line": 358,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 446,
+          "code": "def forward(self, x):"
+        },
+        {
+          "line": 563,
+          "code": "def forward(self, x):"
+        }
+      ],
+      "same_as_worktree": true
+    },
+    {
+      "path": "c873d608:lib/dataset/Parser.py",
+      "bytes": 6229,
+      "sha256": "3e45fa25adafdf2bba79c4d8c09b2dda1def1b2ad98d9ffabfd3e1f002a84263",
+      "anchors": [],
+      "same_as_worktree": true
+    },
+    {
+      "path": "c873d608:lib/dataset/SemanticKitti_Polar9.py",
+      "bytes": 15940,
+      "sha256": "c401767f1e9e235eb355f56eda951a9959399356b5a268468c9f8ec0f0edd5c7",
+      "anchors": [
+        {
+          "line": 330,
+          "code": "def __getitem__(self, index):"
+        },
+        {
+          "line": 413,
+          "code": "drop_mask = (torch.rand(proj_tensor.shape[1:]) > 0.10).unsqueeze(0).float()"
+        }
+      ],
+      "same_as_worktree": false
+    }
+  ],
+  "checkpoints": {
+    "8ch": {
+      "epoch": 61,
+      "bytes": 336301725,
+      "mtime_ns": 1784583299284968715,
+      "selection": null,
+      "best_val_iou": null,
+      "ema": true,
+      "group_count": 1,
+      "group0": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.005,
+        "eps": 1e-08,
+        "initial_lr": 0.003
+      },
+      "params": 28864506,
+      "dropout_calls": {
+        "enc1.net.0.drop": 1,
+        "enc1.net.1.drop": 1,
+        "enc2.net.0.drop": 1,
+        "enc2.net.1.drop": 1,
+        "enc3.net.0.drop": 1,
+        "enc3.net.1.drop": 1,
+        "enc4.net.0.drop": 1,
+        "enc4.net.1.drop": 1,
+        "up4.drop": 1,
+        "up3.drop": 1,
+        "up2.drop": 1,
+        "up1.drop": 1
+      },
+      "optimizer_state_missing": [
+        "gate_scale",
+        "swa.0.norm1.weight",
+        "swa.0.norm1.bias",
+        "swa.0.attn_r.qkv.weight",
+        "swa.0.attn_r.proj.weight",
+        "swa.0.attn_r.proj.bias",
+        "swa.0.attn_r.rpb.table",
+        "swa.0.attn_a.qkv.weight",
+        "swa.0.attn_a.proj.weight",
+        "swa.0.attn_a.proj.bias",
+        "swa.0.attn_a.rpb.table",
+        "swa.0.norm2.weight",
+        "swa.0.norm2.bias",
+        "swa.0.mlp.0.weight",
+        "swa.0.mlp.0.bias",
+        "swa.0.mlp.2.weight",
+        "swa.0.mlp.2.bias",
+        "swa.1.norm1.weight",
+        "swa.1.norm1.bias",
+        "swa.1.attn_r.qkv.weight",
+        "swa.1.attn_r.proj.weight",
+        "swa.1.attn_r.proj.bias",
+        "swa.1.attn_r.rpb.table",
+        "swa.1.attn_a.qkv.weight",
+        "swa.1.attn_a.proj.weight",
+        "swa.1.attn_a.proj.bias",
+        "swa.1.attn_a.rpb.table",
+        "swa.1.norm2.weight",
+        "swa.1.norm2.bias",
+        "swa.1.mlp.0.weight",
+        "swa.1.mlp.0.bias",
+        "swa.1.mlp.2.weight",
+        "swa.1.mlp.2.bias"
+      ],
+      "batchnorm_modules": []
+    },
+    "E1a": {
+      "epoch": 8,
+      "bytes": 456293691,
+      "mtime_ns": 1792798548880436154,
+      "selection": null,
+      "best_val_iou": 0.4968899157711667,
+      "ema": true,
+      "group_count": 1,
+      "group0": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.005,
+        "eps": 1e-08,
+        "initial_lr": 0.002
+      }
+    },
+    "E1b": {
+      "epoch": 15,
+      "bytes": 456297403,
+      "mtime_ns": 1793058335564876224,
+      "selection": null,
+      "best_val_iou": 0.49993515227271074,
+      "ema": true,
+      "group_count": 1,
+      "group0": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.005,
+        "eps": 1e-08,
+        "initial_lr": 0.002
+      }
+    },
+    "E1c": {
+      "epoch": 16,
+      "bytes": 456298555,
+      "mtime_ns": 1794939547535973270,
+      "selection": null,
+      "best_val_iou": 0.5117577235264116,
+      "ema": true,
+      "group_count": 1,
+      "group0": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.005,
+        "eps": 1e-08,
+        "initial_lr": 0.002
+      },
+      "params": 28876586,
+      "dropout_calls": {
+        "enc1.net.0.drop": 1,
+        "enc1.net.1.drop": 1,
+        "enc2.net.0.drop": 1,
+        "enc2.net.1.drop": 1,
+        "enc3.net.0.drop": 1,
+        "enc3.net.1.drop": 1,
+        "enc4.net.0.drop": 1,
+        "enc4.net.1.drop": 1,
+        "up4.drop": 1,
+        "up3.drop": 1,
+        "up2.drop": 1,
+        "up1.drop": 1
+      },
+      "optimizer_state_missing": [
+        "gate_scale",
+        "swa.0.norm1.weight",
+        "swa.0.norm1.bias",
+        "swa.0.attn_r.qkv.weight",
+        "swa.0.attn_r.proj.weight",
+        "swa.0.attn_r.proj.bias",
+        "swa.0.attn_r.rpb.table",
+        "swa.0.attn_a.qkv.weight",
+        "swa.0.attn_a.proj.weight",
+        "swa.0.attn_a.proj.bias",
+        "swa.0.attn_a.rpb.table",
+        "swa.0.norm2.weight",
+        "swa.0.norm2.bias",
+        "swa.0.mlp.0.weight",
+        "swa.0.mlp.0.bias",
+        "swa.0.mlp.2.weight",
+        "swa.0.mlp.2.bias",
+        "swa.1.norm1.weight",
+        "swa.1.norm1.bias",
+        "swa.1.attn_r.qkv.weight",
+        "swa.1.attn_r.proj.weight",
+        "swa.1.attn_r.proj.bias",
+        "swa.1.attn_r.rpb.table",
+        "swa.1.attn_a.qkv.weight",
+        "swa.1.attn_a.proj.weight",
+        "swa.1.attn_a.proj.bias",
+        "swa.1.attn_a.rpb.table",
+        "swa.1.norm2.weight",
+        "swa.1.norm2.bias",
+        "swa.1.mlp.0.weight",
+        "swa.1.mlp.0.bias",
+        "swa.1.mlp.2.weight",
+        "swa.1.mlp.2.bias"
+      ],
+      "batchnorm_modules": []
+    },
+    "E1d": {
+      "epoch": 7,
+      "bytes": 456294523,
+      "mtime_ns": 1795219304174466005,
+      "selection": null,
+      "best_val_iou": 0.49640932476262395,
+      "ema": true,
+      "group_count": 1,
+      "group0": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.005,
+        "eps": 1e-08,
+        "initial_lr": 0.002
+      }
+    },
+    "E1e": {
+      "epoch": 14,
+      "bytes": 456301627,
+      "mtime_ns": 1795549131711692073,
+      "selection": null,
+      "best_val_iou": 0.5082040932779458,
+      "ema": true,
+      "group_count": 1,
+      "group0": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.005,
+        "eps": 1e-08,
+        "initial_lr": 0.002
+      },
+      "params": 28876586,
+      "dropout_calls": {
+        "enc1.net.0.drop": 1,
+        "enc1.net.1.drop": 1,
+        "enc2.net.0.drop": 1,
+        "enc2.net.1.drop": 1,
+        "enc3.net.0.drop": 1,
+        "enc3.net.1.drop": 1,
+        "enc4.net.0.drop": 1,
+        "enc4.net.1.drop": 1,
+        "up4.drop": 1,
+        "up3.drop": 1,
+        "up2.drop": 1,
+        "up1.drop": 1
+      },
+      "optimizer_state_missing": [
+        "gate_scale",
+        "swa.0.norm1.weight",
+        "swa.0.norm1.bias",
+        "swa.0.attn_r.qkv.weight",
+        "swa.0.attn_r.proj.weight",
+        "swa.0.attn_r.proj.bias",
+        "swa.0.attn_r.rpb.table",
+        "swa.0.attn_a.qkv.weight",
+        "swa.0.attn_a.proj.weight",
+        "swa.0.attn_a.proj.bias",
+        "swa.0.attn_a.rpb.table",
+        "swa.0.norm2.weight",
+        "swa.0.norm2.bias",
+        "swa.0.mlp.0.weight",
+        "swa.0.mlp.0.bias",
+        "swa.0.mlp.2.weight",
+        "swa.0.mlp.2.bias",
+        "swa.1.norm1.weight",
+        "swa.1.norm1.bias",
+        "swa.1.attn_r.qkv.weight",
+        "swa.1.attn_r.proj.weight",
+        "swa.1.attn_r.proj.bias",
+        "swa.1.attn_r.rpb.table",
+        "swa.1.attn_a.qkv.weight",
+        "swa.1.attn_a.proj.weight",
+        "swa.1.attn_a.proj.bias",
+        "swa.1.attn_a.rpb.table",
+        "swa.1.norm2.weight",
+        "swa.1.norm2.bias",
+        "swa.1.mlp.0.weight",
+        "swa.1.mlp.0.bias",
+        "swa.1.mlp.2.weight",
+        "swa.1.mlp.2.bias"
+      ],
+      "batchnorm_modules": []
+    },
+    "E1f": {
+      "epoch": 34,
+      "bytes": 457564027,
+      "mtime_ns": 1796627033845165193,
+      "selection": "miou",
+      "best_val_iou": null,
+      "ema": true,
+      "group_count": 1,
+      "group0": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.005,
+        "eps": 1e-08,
+        "initial_lr": 0.001
+      }
+    },
+    "E1g": {
+      "epoch": 14,
+      "bytes": 457291707,
+      "mtime_ns": 1796918212191244043,
+      "selection": "miou",
+      "best_val_iou": null,
+      "ema": true,
+      "group_count": 1,
+      "group0": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.005,
+        "eps": 1e-08,
+        "initial_lr": 0.001
+      },
+      "params": 28876586,
+      "dropout_calls": {
+        "enc1.net.0.drop": 1,
+        "enc1.net.1.drop": 1,
+        "enc2.net.0.drop": 1,
+        "enc2.net.1.drop": 1,
+        "enc3.net.0.drop": 1,
+        "enc3.net.1.drop": 1,
+        "enc4.net.0.drop": 1,
+        "enc4.net.1.drop": 1,
+        "up4.drop": 1,
+        "up3.drop": 1,
+        "up2.drop": 1,
+        "up1.drop": 1
+      },
+      "optimizer_state_missing": [
+        "gate_scale",
+        "swa.0.norm1.weight",
+        "swa.0.norm1.bias",
+        "swa.0.attn_r.qkv.weight",
+        "swa.0.attn_r.proj.weight",
+        "swa.0.attn_r.proj.bias",
+        "swa.0.attn_r.rpb.table",
+        "swa.0.attn_a.qkv.weight",
+        "swa.0.attn_a.proj.weight",
+        "swa.0.attn_a.proj.bias",
+        "swa.0.attn_a.rpb.table",
+        "swa.0.norm2.weight",
+        "swa.0.norm2.bias",
+        "swa.0.mlp.0.weight",
+        "swa.0.mlp.0.bias",
+        "swa.0.mlp.2.weight",
+        "swa.0.mlp.2.bias",
+        "swa.1.norm1.weight",
+        "swa.1.norm1.bias",
+        "swa.1.attn_r.qkv.weight",
+        "swa.1.attn_r.proj.weight",
+        "swa.1.attn_r.proj.bias",
+        "swa.1.attn_r.rpb.table",
+        "swa.1.attn_a.qkv.weight",
+        "swa.1.attn_a.proj.weight",
+        "swa.1.attn_a.proj.bias",
+        "swa.1.attn_a.rpb.table",
+        "swa.1.norm2.weight",
+        "swa.1.norm2.bias",
+        "swa.1.mlp.0.weight",
+        "swa.1.mlp.0.bias",
+        "swa.1.mlp.2.weight",
+        "swa.1.mlp.2.bias"
+      ],
+      "batchnorm_modules": []
+    }
+  },
+  "identities": {
+    "E1a": {
+      "validation_manifest_sha256": "7c01832c70648115061b877d81f4b6b2b3c03ef30ccbd112612c335b6246a04c",
+      "encoder": "98d3ebe4c120b1cc44b3e830cece8d2f4fd3f2401a40a1fb558e811bea161e97",
+      "initial_state_sha256": "043929d1807ae2ae6eb589c0a634ca67e3e8e6711541bf422fe9410608da359e",
+      "db_manifest": "4f4f885b73a0294e2a477f1fbf81f862391233212e23718cd0c18405b9ff78b2",
+      "cache_key": null,
+      "runtime_code_vs_worktree": {
+        "lib/trainer/trainer_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+          "matches": true
+        },
+        "lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0c.py": {
+          "recorded": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0b.py": {
+          "recorded": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+          "matches": true
+        },
+        "lib/utils/pointnet_c2_recipe_e1.py": {
+          "recorded": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+          "matches": true
+        },
+        "lib/models/SJNet3_PointNet_Gated_Local3.py": {
+          "recorded": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+          "matches": true
+        }
+      }
+    },
+    "E1b": {
+      "validation_manifest_sha256": "7c01832c70648115061b877d81f4b6b2b3c03ef30ccbd112612c335b6246a04c",
+      "encoder": "98d3ebe4c120b1cc44b3e830cece8d2f4fd3f2401a40a1fb558e811bea161e97",
+      "initial_state_sha256": "043929d1807ae2ae6eb589c0a634ca67e3e8e6711541bf422fe9410608da359e",
+      "db_manifest": "4f4f885b73a0294e2a477f1fbf81f862391233212e23718cd0c18405b9ff78b2",
+      "cache_key": null,
+      "runtime_code_vs_worktree": {
+        "lib/trainer/trainer_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+          "matches": true
+        },
+        "lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0c.py": {
+          "recorded": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0b.py": {
+          "recorded": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+          "matches": true
+        },
+        "lib/utils/pointnet_c2_recipe_e1.py": {
+          "recorded": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+          "matches": true
+        },
+        "lib/models/SJNet3_PointNet_Gated_Local3.py": {
+          "recorded": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+          "matches": true
+        }
+      }
+    },
+    "E1c": {
+      "validation_manifest_sha256": "7c01832c70648115061b877d81f4b6b2b3c03ef30ccbd112612c335b6246a04c",
+      "encoder": "98d3ebe4c120b1cc44b3e830cece8d2f4fd3f2401a40a1fb558e811bea161e97",
+      "initial_state_sha256": "043929d1807ae2ae6eb589c0a634ca67e3e8e6711541bf422fe9410608da359e",
+      "db_manifest": "4f4f885b73a0294e2a477f1fbf81f862391233212e23718cd0c18405b9ff78b2",
+      "cache_key": null,
+      "runtime_code_vs_worktree": {
+        "lib/trainer/trainer_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+          "matches": true
+        },
+        "lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0c.py": {
+          "recorded": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0b.py": {
+          "recorded": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+          "matches": true
+        },
+        "lib/utils/pointnet_c2_recipe_e1.py": {
+          "recorded": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+          "matches": true
+        },
+        "lib/models/SJNet3_PointNet_Gated_Local3.py": {
+          "recorded": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_basic_e1c.py": {
+          "recorded": "8e52d3a6c5e07a865e0bc4b93cd49a4163b5c36ac95ac000ef9fdbc5e30fdfbd",
+          "matches": true
+        },
+        "lib/dataset/SemanticKitti_PointNet_BasicRawCopyPaste_E1c.py": {
+          "recorded": "706b43310b3185b6449b5af99e7289fe6d53cb58401e4e4d8e05f4bf016dafe3",
+          "matches": true
+        },
+        "lib/trainer/trainer_PointNet_BasicRawCopyPaste_E1c.py": {
+          "recorded": "3f2fb00cb422bd3756cc0ce2ebd557309785ef86ee764a4d4228726916223295",
+          "matches": true
+        },
+        "train_pointnet_basic_raw_copy_paste_e1c.py": {
+          "recorded": "d45534966e0f44d9f1e242fd3eabe5bf6939b071d219cdf082afccd5596af5b3",
+          "matches": true
+        }
+      }
+    },
+    "E1d": {
+      "validation_manifest_sha256": "7c01832c70648115061b877d81f4b6b2b3c03ef30ccbd112612c335b6246a04c",
+      "encoder": "98d3ebe4c120b1cc44b3e830cece8d2f4fd3f2401a40a1fb558e811bea161e97",
+      "initial_state_sha256": "043929d1807ae2ae6eb589c0a634ca67e3e8e6711541bf422fe9410608da359e",
+      "db_manifest": "4f4f885b73a0294e2a477f1fbf81f862391233212e23718cd0c18405b9ff78b2",
+      "cache_key": null,
+      "runtime_code_vs_worktree": {
+        "lib/trainer/trainer_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+          "matches": true
+        },
+        "lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0c.py": {
+          "recorded": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0b.py": {
+          "recorded": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+          "matches": true
+        },
+        "lib/utils/pointnet_c2_recipe_e1.py": {
+          "recorded": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+          "matches": true
+        },
+        "lib/models/SJNet3_PointNet_Gated_Local3.py": {
+          "recorded": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_paper_e1d.py": {
+          "recorded": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+          "matches": true
+        },
+        "train_pointnet_paper_raw_copy_paste_e1d.py": {
+          "recorded": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+          "matches": true
+        },
+        "compare_pointnet_paper_e1d.py": {
+          "recorded": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+          "matches": true
+        },
+        "verify_pointnet_paper_e1d.py": {
+          "recorded": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+          "matches": true
+        },
+        "tests/test_pointnet_paper_e1d.py": {
+          "recorded": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+          "matches": true
+        }
+      }
+    },
+    "E1e": {
+      "validation_manifest_sha256": "7c01832c70648115061b877d81f4b6b2b3c03ef30ccbd112612c335b6246a04c",
+      "encoder": "98d3ebe4c120b1cc44b3e830cece8d2f4fd3f2401a40a1fb558e811bea161e97",
+      "initial_state_sha256": "043929d1807ae2ae6eb589c0a634ca67e3e8e6711541bf422fe9410608da359e",
+      "db_manifest": "4f4f885b73a0294e2a477f1fbf81f862391233212e23718cd0c18405b9ff78b2",
+      "cache_key": null,
+      "runtime_code_vs_worktree": {
+        "lib/trainer/trainer_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+          "matches": true
+        },
+        "lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0c.py": {
+          "recorded": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0b.py": {
+          "recorded": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+          "matches": true
+        },
+        "lib/utils/pointnet_c2_recipe_e1.py": {
+          "recorded": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+          "matches": true
+        },
+        "lib/models/SJNet3_PointNet_Gated_Local3.py": {
+          "recorded": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_paper_e1d.py": {
+          "recorded": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+          "matches": true
+        },
+        "train_pointnet_paper_raw_copy_paste_e1d.py": {
+          "recorded": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+          "matches": true
+        },
+        "compare_pointnet_paper_e1d.py": {
+          "recorded": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+          "matches": true
+        },
+        "verify_pointnet_paper_e1d.py": {
+          "recorded": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+          "matches": true
+        },
+        "tests/test_pointnet_paper_e1d.py": {
+          "recorded": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+          "matches": true
+        },
+        "build_donors_e1e.py": {
+          "recorded": "08002ec558ed6145071e25f6fd0e15398dc102e1f86fd2b374f0170e5412b9c7",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e1e.py": {
+          "recorded": "0ff75c2244b6c328f6faafa7fb27f1bb8ef7d364e08c71b82e82aa626790482f",
+          "matches": true
+        },
+        "verify_pointnet_e1e.py": {
+          "recorded": "98b79a8854dee81d965ded3d7981ef554bd2110e408f98d903b9cd30ea6b0062",
+          "matches": true
+        },
+        "tests/test_pointnet_e1e.py": {
+          "recorded": "ca379a67c45d5ebc474ae5a9b2d9cfc65a5a026f3612f4833ad852c0ef5369bf",
+          "matches": true
+        },
+        "train_pointnet_paper_e1e.py": {
+          "recorded": "bfafd56a93bc871e8bfb288c0e38b7d1b0fffcc0c326cface52ccc6550ea1053",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_basic_e1c.py": {
+          "recorded": "8e52d3a6c5e07a865e0bc4b93cd49a4163b5c36ac95ac000ef9fdbc5e30fdfbd",
+          "matches": true
+        },
+        "lib/utils/laserscan_Pointnet.py": {
+          "recorded": "ef5c1586bc45ce28585cf8b66f9ccf18dc364afd72586020edfeef552697829a",
+          "matches": true
+        },
+        "generate_point_features.py": {
+          "recorded": "f6628e85dc935aad2cb7bc54e959ed843b312e55919e56eb657e76992aef2a2c",
+          "matches": true
+        },
+        "verify_raw_copy_paste_e0c.py": {
+          "recorded": "87c2ea1146cab29f97a02c05f86714c0c496960d41635565eee0518b223fcf14",
+          "matches": true
+        }
+      }
+    },
+    "E1f": {
+      "validation_manifest_sha256": "7c01832c70648115061b877d81f4b6b2b3c03ef30ccbd112612c335b6246a04c",
+      "encoder": "98d3ebe4c120b1cc44b3e830cece8d2f4fd3f2401a40a1fb558e811bea161e97",
+      "initial_state_sha256": "043929d1807ae2ae6eb589c0a634ca67e3e8e6711541bf422fe9410608da359e",
+      "db_manifest": "4f4f885b73a0294e2a477f1fbf81f862391233212e23718cd0c18405b9ff78b2",
+      "cache_key": null,
+      "runtime_code_vs_worktree": {
+        "lib/trainer/trainer_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+          "matches": true
+        },
+        "lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0c.py": {
+          "recorded": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0b.py": {
+          "recorded": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+          "matches": true
+        },
+        "lib/utils/pointnet_c2_recipe_e1.py": {
+          "recorded": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+          "matches": true
+        },
+        "lib/models/SJNet3_PointNet_Gated_Local3.py": {
+          "recorded": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_paper_e1d.py": {
+          "recorded": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+          "matches": true
+        },
+        "train_pointnet_paper_raw_copy_paste_e1d.py": {
+          "recorded": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+          "matches": true
+        },
+        "compare_pointnet_paper_e1d.py": {
+          "recorded": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+          "matches": true
+        },
+        "verify_pointnet_paper_e1d.py": {
+          "recorded": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+          "matches": true
+        },
+        "tests/test_pointnet_paper_e1d.py": {
+          "recorded": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+          "matches": true
+        },
+        "build_donors_e1e.py": {
+          "recorded": "08002ec558ed6145071e25f6fd0e15398dc102e1f86fd2b374f0170e5412b9c7",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e1e.py": {
+          "recorded": "0ff75c2244b6c328f6faafa7fb27f1bb8ef7d364e08c71b82e82aa626790482f",
+          "matches": true
+        },
+        "verify_pointnet_e1e.py": {
+          "recorded": "98b79a8854dee81d965ded3d7981ef554bd2110e408f98d903b9cd30ea6b0062",
+          "matches": true
+        },
+        "tests/test_pointnet_e1e.py": {
+          "recorded": "ca379a67c45d5ebc474ae5a9b2d9cfc65a5a026f3612f4833ad852c0ef5369bf",
+          "matches": true
+        },
+        "train_pointnet_paper_e1e.py": {
+          "recorded": "bfafd56a93bc871e8bfb288c0e38b7d1b0fffcc0c326cface52ccc6550ea1053",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_basic_e1c.py": {
+          "recorded": "8e52d3a6c5e07a865e0bc4b93cd49a4163b5c36ac95ac000ef9fdbc5e30fdfbd",
+          "matches": true
+        },
+        "lib/utils/laserscan_Pointnet.py": {
+          "recorded": "ef5c1586bc45ce28585cf8b66f9ccf18dc364afd72586020edfeef552697829a",
+          "matches": true
+        },
+        "generate_point_features.py": {
+          "recorded": "f6628e85dc935aad2cb7bc54e959ed843b312e55919e56eb657e76992aef2a2c",
+          "matches": true
+        },
+        "verify_raw_copy_paste_e0c.py": {
+          "recorded": "87c2ea1146cab29f97a02c05f86714c0c496960d41635565eee0518b223fcf14",
+          "matches": true
+        }
+      }
+    },
+    "E1g": {
+      "validation_manifest_sha256": "7c01832c70648115061b877d81f4b6b2b3c03ef30ccbd112612c335b6246a04c",
+      "encoder": "98d3ebe4c120b1cc44b3e830cece8d2f4fd3f2401a40a1fb558e811bea161e97",
+      "initial_state_sha256": "043929d1807ae2ae6eb589c0a634ca67e3e8e6711541bf422fe9410608da359e",
+      "db_manifest": "4f4f885b73a0294e2a477f1fbf81f862391233212e23718cd0c18405b9ff78b2",
+      "cache_key": "0d916e87e03940e349eca17b4184a28fba0492b58e8334bcb92346228cebcaa9",
+      "runtime_code_vs_worktree": {
+        "lib/trainer/trainer_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "dc5171af4b2ddb0976111dd283cc4fe1be4876a3206728d64170428c145654f3",
+          "matches": true
+        },
+        "lib/dataset/SemanticKitti_PointNet_RawCopyPaste_E1.py": {
+          "recorded": "a57395bc769d9e3797b42bcff15d41e5780e6e5daa031479473408ae6c64c347",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0c.py": {
+          "recorded": "0432a184eb0a22033adc2ef19d9db947eecb1b951cbd5222be1a673665fb2785",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e0b.py": {
+          "recorded": "c4022a594f8a113ca58cc5b1f7e333edff72d8c6bb75fbf3e9c9c84b08fe2cca",
+          "matches": true
+        },
+        "lib/utils/pointnet_c2_recipe_e1.py": {
+          "recorded": "2b591ff769972effa208110fe36bb7de8f11aa12688d00a7abf8d9d2449dfb5c",
+          "matches": true
+        },
+        "lib/models/SJNet3_PointNet_Gated_Local3.py": {
+          "recorded": "9d0a2a1740d2833f5d298b6803e8b10e35bf222c7e428e5ffd94671099228258",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_paper_e1d.py": {
+          "recorded": "9b18b5cdc040d58aa99df847395bcc594a888dd44081b4acda0382a80cecb05b",
+          "matches": true
+        },
+        "train_pointnet_paper_raw_copy_paste_e1d.py": {
+          "recorded": "2067a9d5cb454df8bcb5c0415b5f3ba624d0beab7a3a5c412d36838496aabd61",
+          "matches": true
+        },
+        "compare_pointnet_paper_e1d.py": {
+          "recorded": "d41d5e103121dd156bb90f767ef09557d58ace79f83a3572a64d4d75c373a780",
+          "matches": true
+        },
+        "verify_pointnet_paper_e1d.py": {
+          "recorded": "20a57ecd40464abfb4ee4e718ae03f1b294a5e073a172cd21e32b6d0ade6930e",
+          "matches": true
+        },
+        "tests/test_pointnet_paper_e1d.py": {
+          "recorded": "36af7195f86733f35ee4f27aa9b2d7622281cc57866d166c25b5de6a3eb90359",
+          "matches": true
+        },
+        "build_donors_e1e.py": {
+          "recorded": "08002ec558ed6145071e25f6fd0e15398dc102e1f86fd2b374f0170e5412b9c7",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_e1e.py": {
+          "recorded": "0ff75c2244b6c328f6faafa7fb27f1bb8ef7d364e08c71b82e82aa626790482f",
+          "matches": true
+        },
+        "verify_pointnet_e1e.py": {
+          "recorded": "98b79a8854dee81d965ded3d7981ef554bd2110e408f98d903b9cd30ea6b0062",
+          "matches": true
+        },
+        "tests/test_pointnet_e1e.py": {
+          "recorded": "ca379a67c45d5ebc474ae5a9b2d9cfc65a5a026f3612f4833ad852c0ef5369bf",
+          "matches": true
+        },
+        "train_pointnet_paper_e1e.py": {
+          "recorded": "bfafd56a93bc871e8bfb288c0e38b7d1b0fffcc0c326cface52ccc6550ea1053",
+          "matches": true
+        },
+        "lib/utils/raw_point_copy_paste_basic_e1c.py": {
+          "recorded": "8e52d3a6c5e07a865e0bc4b93cd49a4163b5c36ac95ac000ef9fdbc5e30fdfbd",
+          "matches": true
+        },
+        "lib/utils/laserscan_Pointnet.py": {
+          "recorded": "ef5c1586bc45ce28585cf8b66f9ccf18dc364afd72586020edfeef552697829a",
+          "matches": true
+        },
+        "generate_point_features.py": {
+          "recorded": "f6628e85dc935aad2cb7bc54e959ed843b312e55919e56eb657e76992aef2a2c",
+          "matches": true
+        },
+        "verify_raw_copy_paste_e0c.py": {
+          "recorded": "87c2ea1146cab29f97a02c05f86714c0c496960d41635565eee0518b223fcf14",
+          "matches": true
+        }
+      }
+    }
+  },
+  "encoder_full_match": true,
+  "pretrain": {
+    "epoch": 6,
+    "val_miou": 0.17547746002674103,
+    "val_accuracy": 0.6763847470283508,
+    "small_miou": 0.030179038643836975,
+    "feature_dim": 16,
+    "num_classes": 20
+  },
+  "amp": {
+    "counts": {
+      "restore": 3,
+      "update_ok": 610
+    },
+    "latest": {
+      "event": "update_ok",
+      "unix_time": 1796979964.8708656,
+      "pid": 2263,
+      "epoch": 23,
+      "batch": 1250,
+      "loss": 0.25028303265571594,
+      "scale": 65536.0,
+      "gradient_norm": 0.3738803565502167
+    },
+    "scales": [
+      65536.0
+    ]
+  },
+  "log_tail": [
+    "2026-12-11 17:51:59.173 | INFO     | resume_pointnet_e1f_amp:event:50 - AMP resume | {'event': 'update_ok', 'unix_time': 1796979119.1730185, 'pid': 2263, 'epoch': 23, 'batch': 500, 'loss': 0.22084161639213562, 'scale': 65536.0, 'gradient_norm': 0.27821433544158936}",
+    "2026-12-11 17:56:40.874 | INFO     | resume_pointnet_e1f_amp:event:50 - AMP resume | {'event': 'update_ok', 'unix_time': 1796979400.873513, 'pid': 2263, 'epoch': 23, 'batch': 750, 'loss': 0.32054996490478516, 'scale': 65536.0, 'gradient_norm': 0.4099569022655487}",
+    "2026-12-11 18:01:20.793 | INFO     | resume_pointnet_e1f_amp:event:50 - AMP resume | {'event': 'update_ok', 'unix_time': 1796979680.7931674, 'pid': 2263, 'epoch': 23, 'batch': 1000, 'loss': 0.16543447971343994, 'scale': 65536.0, 'gradient_norm': 0.3168952167034149}",
+    "2026-12-11 18:06:04.872 | INFO     | resume_pointnet_e1f_amp:event:50 - AMP resume | {'event': 'update_ok', 'unix_time': 1796979964.8708656, 'pid': 2263, 'epoch': 23, 'batch': 1250, 'loss': 0.25028303265571594, 'scale': 65536.0, 'gradient_norm': 0.3738803565502167}"
+  ]
+}

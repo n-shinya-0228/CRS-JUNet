@@ -1,0 +1,10 @@
+name,registered,id_based,seq_instance_groups,same_id_adjacent_frame_entries,cluster_or_no_id
+bicycle,2034,2034,99,1989,0
+motorcycle,1510,1510,44,1500,0
+truck,1241,1241,15,1209,0
+other-vehicle,3607,3607,67,3569,0
+person,2882,2882,65,2819,0
+bicyclist,647,647,21,621,0
+motorcyclist,286,286,3,250,0
+pole,2597,0,0,0,2597
+traffic-sign,411,0,0,0,411
