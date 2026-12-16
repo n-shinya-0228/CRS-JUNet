@@ -1,0 +1,9 @@
+# Overlay on the archived E-PN.1h run. Epochs are zero-based.
+train:
+  w_decay: 0.01
+raw_copy_paste:
+  probability: 0.25
+input_cell_dropout:
+  probability: 0.5
+  erase_rate: 0.05
+comparison_pause_epoch: 20

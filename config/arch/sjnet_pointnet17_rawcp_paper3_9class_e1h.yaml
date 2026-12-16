@@ -1,0 +1,12 @@
+# E-PN.1e saved arch_cfg.yaml plus the verified E-PN.1g partial cache.
+feature_regeneration: partial
+training_feature_cache: e1g_deterministic_pnonly
+evaluation_primary_mode: height_off
+auxiliary_loss:
+  main: 1.0
+  aux2: 0.30
+  aux4: 0.15
+  aux8: 0.10
+  linear_decay_heads: [aux2, aux4]
+  start_epoch: 50
+  end_epoch: 60

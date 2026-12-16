@@ -1,0 +1,11 @@
+# Overlay on the resolved home E-PN.1f recipe. Epoch numbers are zero based.
+feature_regeneration: partial
+training_feature_cache: e1g_deterministic_pnonly
+auxiliary_loss:
+  main: 1.0
+  aux2: 0.30
+  aux4: 0.15
+  aux8: 0.10
+  linear_decay_heads: [aux2, aux4]
+  start_epoch: 10
+  end_epoch: 25
