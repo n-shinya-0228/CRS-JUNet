@@ -1,0 +1,240 @@
+2026-12-14T12:39:56.264495+09:00 launcher 8497 analysis/rider_height_postprocess_ablation/launch_h0c.py smoke
+2026-12-14T12:39:56.264665+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --smoke --models E.1e E.1c E.1a 8ch C.2 E.1g E.1f E.1b E.1d D2_Hard D2_Soft
+2026-12-14T12:39:56.264916+09:00 PID 8498
+8ch ['8ch'] model_ema 61 3dbc5d39b64e9cd162b9d94828c88d1f03f132dba2723e4f2e0e36329bbedd04
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+8ch (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+8ch ['8ch'] 3 / 3 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+8ch smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/58600ec3374a746b86d0ec4b974d4cf0fd3d219f550e7abf82e38c9d37317202/8ch.json
+C.2 ['C.2', 'D2_Hard', 'D2_Soft'] model_ema 18 23b581814e920afe8f463666f1cbf6d7a3e1b3d131577bef82239bb7fdb5fc9b
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+C.2 (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+stage1 (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+D2_Hard (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+D2_Soft (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+C.2 ['C.2', 'D2_Hard', 'D2_Soft'] 3 / 3 eval (3, 24, 512, 512) peak_allocated_MiB=3231.5
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+C.2 smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/77dcb5e0133a3ddaefdc839c6a81658a7fd24e67bc3488836303f3674cdb11fb/C.2.json
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+D2_Hard smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/77dcb5e0133a3ddaefdc839c6a81658a7fd24e67bc3488836303f3674cdb11fb/D2_Hard.json
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+D2_Soft smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/77dcb5e0133a3ddaefdc839c6a81658a7fd24e67bc3488836303f3674cdb11fb/D2_Soft.json
+E.1a ['E.1a'] model_ema 8 a56b3da00e1700242bc725d0c7929b9cf7ed3778b94dec35396fed72a19786c1
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1a (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+E.1a ['E.1a'] 3 / 3 eval (3, 24, 512, 512) peak_allocated_MiB=2859.0
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1a smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/049f02706686ef49d3cc23cce03060ef78c303a570dccb9faa9f33dc816dd700/E.1a.json
+E.1c ['E.1c'] model_ema 16 979a528e6785e161b7540f237f1239332ac202b96babc91d82af23c5b0690d07
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1c (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+E.1c ['E.1c'] 3 / 3 eval (3, 24, 512, 512) peak_allocated_MiB=2859.0
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1c smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/b26347cbd1fc24f5d7a8b3721c902675d74ed1a92d9c29cf69303bb4f6d4dd82/E.1c.json
+E.1e ['E.1e'] model_ema 14 c7d7ec5642111067f346f760c6f97b05c3ed02f1b7015072508737496b7c3ec7
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1e (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+E.1e ['E.1e'] 3 / 3 eval (3, 24, 512, 512) peak_allocated_MiB=2859.0
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1e smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/acaf3f14b4aea22495dec71b95de51d6e1807de9fb5343d9aee73837d74a1819/E.1e.json
+E.1g ['E.1g'] model_ema 28 75f3c4f07622e499e4fc2476cfdf121e8aa1da7835069a7d9a988a5d80d2a953
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1g (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+E.1g ['E.1g'] 3 / 3 eval (3, 24, 512, 512) peak_allocated_MiB=2859.0
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1g smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/c2ba082b1d837e438a3eae755118f8026adcc1e10f20d32e6d80e095dfcb3e5d/E.1g.json
+E.1f ['E.1f'] model_ema 34 97eaaab1f6bb25226c4c80de7377ee85aaea09fff4ee15788cd7b8df25553348
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1f (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+E.1f ['E.1f'] 3 / 3 eval (3, 24, 512, 512) peak_allocated_MiB=2859.0
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1f smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/7c5fd0cb14b1b2f87f1007bc326da969bfad80399c1e832f2d5e1c1b268a2197/E.1f.json
+E.1b ['E.1b'] model_ema 15 cfb06ec02271dcdc73d642c6871c0bc834218a50a7bb0cdb2cebf44ac37214ac
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1b (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+E.1b ['E.1b'] 3 / 3 eval (3, 24, 512, 512) peak_allocated_MiB=2859.0
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1b smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/8aaced88c540a45cbaecd192c56a421cbd45417d295c2fab0c679a3ef22d4bca/E.1b.json
+E.1d ['E.1d'] model_ema 7 caf5ffb97fc592fe2cec3c3b9cf85b09eb9860d3bc9e1ef98430389304038768
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1d (3, 20, 512, 512) A prediction+matrix and ABCD rewrites PASS
+E.1d ['E.1d'] 3 / 3 eval (3, 24, 512, 512) peak_allocated_MiB=2859.0
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1d smoke /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/056c6653af7957b9fb96e60c1edb0ac0a9a285c583da5c9b20f06e9f96402581/E.1d.json
+2026-12-14T12:40:19.046292+09:00 exit 0 reused []
+2026-12-14T12:40:19.046449+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --smoke --models E.1e E.1c E.1a 8ch C.2 E.1g E.1f E.1b E.1d D2_Hard D2_Soft
+2026-12-14T12:40:19.046781+09:00 PID 8862
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/58600ec3374a746b86d0ec4b974d4cf0fd3d219f550e7abf82e38c9d37317202/8ch.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/77dcb5e0133a3ddaefdc839c6a81658a7fd24e67bc3488836303f3674cdb11fb/C.2.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/77dcb5e0133a3ddaefdc839c6a81658a7fd24e67bc3488836303f3674cdb11fb/D2_Hard.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/77dcb5e0133a3ddaefdc839c6a81658a7fd24e67bc3488836303f3674cdb11fb/D2_Soft.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/049f02706686ef49d3cc23cce03060ef78c303a570dccb9faa9f33dc816dd700/E.1a.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/b26347cbd1fc24f5d7a8b3721c902675d74ed1a92d9c29cf69303bb4f6d4dd82/E.1c.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/acaf3f14b4aea22495dec71b95de51d6e1807de9fb5343d9aee73837d74a1819/E.1e.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/c2ba082b1d837e438a3eae755118f8026adcc1e10f20d32e6d80e095dfcb3e5d/E.1g.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/7c5fd0cb14b1b2f87f1007bc326da969bfad80399c1e832f2d5e1c1b268a2197/E.1f.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/8aaced88c540a45cbaecd192c56a421cbd45417d295c2fab0c679a3ef22d4bca/E.1b.json
+Reused /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/056c6653af7957b9fb96e60c1edb0ac0a9a285c583da5c9b20f06e9f96402581/E.1d.json
+2026-12-14T12:40:21.799451+09:00 exit 0 reused ['8ch', 'C.2', 'D2_Hard', 'D2_Soft', 'E.1a', 'E.1b', 'E.1c', 'E.1d', 'E.1e', 'E.1f', 'E.1g']
+2026-12-14T12:40:21.799672+09:00 smoke and resume PASS be1bdba8d613645c77e75c803e2d61a59e25daac4f93d7a7694df6bf7ff9fa18

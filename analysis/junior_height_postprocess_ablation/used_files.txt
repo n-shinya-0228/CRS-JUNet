@@ -1,0 +1,5 @@
+hirobe/SphericalBEVFusion_NoCopyPaste_bs2_1127/{arch_cfg.yaml,data_cfg.yaml,metrics.jsonl,best_val.path,used_files.text,results.json}
+hirobe/SphericalBEVFusion_NoCopyPaste_bs2_1127/provenance/spherical_bev_fusion/{trainer,model,dataset,projection,validation_cache}.py
+SemanticKitti/sequences/08/{velodyne,labels}
+analysis/rider_height_postprocess_ablation/group_metrics.csv
+analysis/junior_height_postprocess_ablation/evaluate.py

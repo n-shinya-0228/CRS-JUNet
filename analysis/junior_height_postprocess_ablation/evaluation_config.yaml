@@ -1,0 +1,15 @@
+run: hirobe/SphericalBEVFusion_NoCopyPaste_bs2_1127
+architecture: arch_cfg.yaml
+mapping: data_cfg.yaml
+checkpoint: best_val.path
+weights: model
+sequence: "08"
+scans: 4071
+batch_size: 2
+workers: 4
+precision: fp32
+height_correction: absent
+ignore_gt: 0
+cache: false
+augmentation: false
+copy_paste: false

@@ -1,0 +1,13 @@
+PID 1149606 previous {'mIoU': 0.45869678258895874, 'Small7': 0.29343301909310476, 'CP9': 0.28642884062396157, 'CP5': 0.2677410334348679, 'Accuracy': 0.8995184898376465}
+2 scans torch.Size([2, 20, 512, 512]) 1.99 scans/s 872.0048828125 MiB peak
+20 scans torch.Size([2, 20, 512, 512]) 16.6 scans/s 913.0048828125 MiB peak
+500 scans torch.Size([2, 20, 512, 512]) 53.75 scans/s 913.0048828125 MiB peak
+1000 scans torch.Size([2, 20, 512, 512]) 58.48 scans/s 913.0048828125 MiB peak
+1500 scans torch.Size([2, 20, 512, 512]) 59.31 scans/s 913.0048828125 MiB peak
+2000 scans torch.Size([2, 20, 512, 512]) 59.53 scans/s 913.0048828125 MiB peak
+2500 scans torch.Size([2, 20, 512, 512]) 60.16 scans/s 913.0048828125 MiB peak
+3000 scans torch.Size([2, 20, 512, 512]) 60.52 scans/s 913.0048828125 MiB peak
+3500 scans torch.Size([2, 20, 512, 512]) 60.66 scans/s 913.0048828125 MiB peak
+4000 scans torch.Size([2, 20, 512, 512]) 60.94 scans/s 913.0048828125 MiB peak
+4071 scans torch.Size([1, 20, 512, 512]) 60.96 scans/s 913.0048828125 MiB peak
+DONE 全件再評価。保存値との差：mIoU +0.00000000 pp、クラス別最大絶対差 0.00000000 pp、Accuracy +0.00000000 pp。 {'mIoU': 0.45869678258895874, 'Small7': 0.29343301909310476, 'CP9': 0.28642884062396157, 'CP5': 0.2677410334348679, 'Accuracy': 0.8995184898376465}

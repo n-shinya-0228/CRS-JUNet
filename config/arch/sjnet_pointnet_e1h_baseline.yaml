@@ -1,0 +1,21 @@
+# Overlay on the archived E.1e training_config.yaml (not the current repo defaults).
+train:
+  w_decay: 0.005
+  early_stopping:
+    enabled: false
+model:
+  dropout: 0.30
+copy_paste:
+  probability: 0.5
+  max_objects_per_scan: 3
+aux_decay:
+  start_epoch: 50
+  end_epoch: 60
+  aux2: 0.30
+  aux4: 0.15
+  aux8: 0.10
+cell_dropout:
+  probability: 0.5
+  rate: 0.10
+comparison_end_epoch: 30
+validation_standard: D

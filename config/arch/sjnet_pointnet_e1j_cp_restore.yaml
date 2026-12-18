@@ -1,0 +1,3 @@
+# Sole override on the verified E.1i configuration.
+copy_paste:
+  probability: 0.50

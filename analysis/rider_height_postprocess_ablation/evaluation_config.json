@@ -1,0 +1,15 @@
+{
+  "dataset": "SemanticKitti",
+  "sequence": "08",
+  "scans": 4071,
+  "batch_size": 3,
+  "workers": 4,
+  "seed": 0,
+  "threshold_m": -0.8,
+  "groups": {
+    "CP5": [2,3,4,5,6],
+    "CP9": [2,3,4,5,6,7,8,18,19],
+    "Small7": [2,3,6,7,8,18,19]
+  },
+  "acceptance": {"miou": 0.0001, "accuracy": 0.0001, "class_iou": 0.0001, "rounded_class_iou": 0.00050001}
+}

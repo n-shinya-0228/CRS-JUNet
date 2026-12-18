@@ -1,0 +1,350 @@
+2026-12-14T12:40:31.990783+09:00 launcher 8984 analysis/rider_height_postprocess_ablation/launch_h0c.py full
+2026-12-14T12:40:31.990981+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models E.1e
+2026-12-14T12:40:31.991314+09:00 PID 8986
+E.1e ['E.1e'] model_ema 14 c7d7ec5642111067f346f760c6f97b05c3ed02f1b7015072508737496b7c3ec7
+E.1e ['E.1e'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1e ['E.1e'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1e pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/d82060bff67e19ea033667b973c5fd4d89b5d0ca223e51019e448b2822db4098/E.1e.json
+2026-12-14T12:48:27.350245+09:00 exit 0 reused []
+2026-12-14T12:48:27.350793+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models E.1c
+2026-12-14T12:48:27.351911+09:00 PID 10721
+E.1c ['E.1c'] model_ema 16 979a528e6785e161b7540f237f1239332ac202b96babc91d82af23c5b0690d07
+E.1c ['E.1c'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1c ['E.1c'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1c pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/b349c1165713f6627928bc722ae189a57fc1cefbffcb66e2743fdceb793db32c/E.1c.json
+2026-12-14T12:56:23.576783+09:00 exit 0 reused []
+2026-12-14T12:56:23.576951+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models E.1a
+2026-12-14T12:56:23.577960+09:00 PID 13022
+E.1a ['E.1a'] model_ema 8 a56b3da00e1700242bc725d0c7929b9cf7ed3778b94dec35396fed72a19786c1
+E.1a ['E.1a'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1a ['E.1a'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1a pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/c6b3366e731bf541e1d218350e43699405ebcb1b13fc28f453510e3252cb2214/E.1a.json
+2026-12-14T13:04:19.752216+09:00 exit 0 reused []
+2026-12-14T13:04:19.752417+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models 8ch
+2026-12-14T13:04:19.753121+09:00 PID 14643
+8ch ['8ch'] model_ema 61 3dbc5d39b64e9cd162b9d94828c88d1f03f132dba2723e4f2e0e36329bbedd04
+8ch ['8ch'] 3 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 300 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 600 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 900 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 1200 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 1500 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 1800 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 2100 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 2400 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 2700 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 3000 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 3300 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 3600 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+8ch ['8ch'] 3900 / 4071 eval (3, 8, 512, 512) peak_allocated_MiB=10219.5
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+8ch pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/286f5ff8a6cf88bcda6d938eecc7de0c2f6b5086866e6ebee25a64d6d2ad9a1d/8ch.json
+2026-12-14T13:11:50.698073+09:00 exit 0 reused []
+2026-12-14T13:11:50.698249+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models C.2
+2026-12-14T13:11:50.698692+09:00 PID 16081
+C.2 ['C.2'] model_ema 18 23b581814e920afe8f463666f1cbf6d7a3e1b3d131577bef82239bb7fdb5fc9b
+C.2 ['C.2'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['C.2'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+C.2 review /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/8bf2a7ee290a3829db171dc6d297471fa7c1134542b14718dae74c7166067e8b/C.2.json
+Traceback (most recent call last):
+  File "/home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py", line 391, in <module>
+    main()
+  File "/home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py", line 387, in main
+    run_group(group["checkpoint_ref"],names,ids,device,3 if args.smoke else 0,args.resume)
+  File "/home/ns/CRS-JUNet/.venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py", line 365, in run_group
+    require(not failed, f"Do not interpret results before reviewing A: {failed}")
+  File "/home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py", line 44, in require
+    raise ValueError(message)
+ValueError: Do not interpret results before reviewing A: ['C.2']
+2026-12-14T13:19:47.305260+09:00 exit 1 reused []
+2026-12-14T13:19:47.305529+09:00 HOLD ['C.2']
+2026-12-14T13:19:47.305670+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models E.1g
+2026-12-14T13:19:47.306484+09:00 PID 17574
+E.1g ['E.1g'] model_ema 28 75f3c4f07622e499e4fc2476cfdf121e8aa1da7835069a7d9a988a5d80d2a953
+E.1g ['E.1g'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1g ['E.1g'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1g pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/a92e2d15af4359b3cd80139cfc137c0b83718422d8e655f98c7bce4ab38fb6ce/E.1g.json
+2026-12-14T13:27:43.435130+09:00 exit 0 reused []
+2026-12-14T13:27:43.435293+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models E.1f
+2026-12-14T13:27:43.435874+09:00 PID 19070
+E.1f ['E.1f'] model_ema 34 97eaaab1f6bb25226c4c80de7377ee85aaea09fff4ee15788cd7b8df25553348
+E.1f ['E.1f'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1f ['E.1f'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1f pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/6a6e3cbd135c9e496d22fe6f848226772aa5b903270a0ad1082168fe5c11cc49/E.1f.json
+2026-12-14T13:35:39.417507+09:00 exit 0 reused []
+2026-12-14T13:35:39.417683+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models E.1b
+2026-12-14T13:35:39.418384+09:00 PID 20553
+E.1b ['E.1b'] model_ema 15 cfb06ec02271dcdc73d642c6871c0bc834218a50a7bb0cdb2cebf44ac37214ac
+E.1b ['E.1b'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1b ['E.1b'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1b pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/9d751a3d179fe4d3207cc5f46272c2403f68f914c09265d01a3f994d0a873380/E.1b.json
+2026-12-14T13:43:36.455141+09:00 exit 0 reused []
+2026-12-14T13:43:36.455336+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models E.1d
+2026-12-14T13:43:36.455947+09:00 PID 22064
+E.1d ['E.1d'] model_ema 7 caf5ffb97fc592fe2cec3c3b9cf85b09eb9860d3bc9e1ef98430389304038768
+E.1d ['E.1d'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+E.1d ['E.1d'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+E.1d pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/abdf4265c6730a876e3223f51e91fa191d39bdf31d87d1e783aa213df7a5278a/E.1d.json
+2026-12-14T13:51:33.710701+09:00 exit 0 reused []
+2026-12-14T13:51:33.710964+09:00 /home/ns/CRS-JUNet/.venv/bin/python -Bu /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/evaluate.py --device cuda --resume --models D2_Hard D2_Soft
+2026-12-14T13:51:33.711508+09:00 PID 23559
+C.2 ['D2_Hard', 'D2_Soft'] model_ema 18 23b581814e920afe8f463666f1cbf6d7a3e1b3d131577bef82239bb7fdb5fc9b
+C.2 ['D2_Hard', 'D2_Soft'] 3 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 1200 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 1500 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 1800 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 2100 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 2400 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 2700 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 3000 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 3300 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 3600 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+C.2 ['D2_Hard', 'D2_Soft'] 3900 / 4071 eval (3, 24, 512, 512) peak_allocated_MiB=10507.6
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+D2_Hard pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/8bf2a7ee290a3829db171dc6d297471fa7c1134542b14718dae74c7166067e8b/D2_Hard.json
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+[IOU EVAL] IGNORE:  tensor([0])
+[IOU EVAL] INCLUDE:  tensor([ 1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+        19])
+D2_Soft pass /home/ns/CRS-JUNet/analysis/rider_height_postprocess_ablation/results/8bf2a7ee290a3829db171dc6d297471fa7c1134542b14718dae74c7166067e8b/D2_Soft.json
+2026-12-14T14:13:24.757886+09:00 exit 0 reused []
+2026-12-14T14:13:24.758173+09:00 finished; review required: ['C.2']

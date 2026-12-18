@@ -1,0 +1,8 @@
+# Only these overrides on the verified E.1h recipe.
+cell_dropout:
+  rate: 0.05
+copy_paste:
+  probability: 0.25
+train:
+  w_decay: 0.01
+comparison_end_epoch: 20

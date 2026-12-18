@@ -1,0 +1,125 @@
+{
+  "phase": "H.0a design only",
+  "executed": false,
+  "manifest": "checkpoint_manifest.json",
+  "priority": [
+    "8ch",
+    "C.2",
+    "E.1a",
+    "E.1c",
+    "E.1e",
+    "E.1g",
+    "E.1f"
+  ],
+  "additional": [
+    "E.1b",
+    "E.1d",
+    "D2_Hard",
+    "D2_Soft"
+  ],
+  "groups": [
+    {
+      "checkpoint_ref": "8ch",
+      "outputs": [
+        "8ch"
+      ]
+    },
+    {
+      "checkpoint_ref": "C.2",
+      "outputs": [
+        "C.2",
+        "D2_Hard",
+        "D2_Soft"
+      ]
+    },
+    {
+      "checkpoint_ref": "E.1a",
+      "outputs": [
+        "E.1a"
+      ]
+    },
+    {
+      "checkpoint_ref": "E.1c",
+      "outputs": [
+        "E.1c"
+      ]
+    },
+    {
+      "checkpoint_ref": "E.1e",
+      "outputs": [
+        "E.1e"
+      ]
+    },
+    {
+      "checkpoint_ref": "E.1g",
+      "outputs": [
+        "E.1g"
+      ]
+    },
+    {
+      "checkpoint_ref": "E.1f",
+      "outputs": [
+        "E.1f"
+      ]
+    },
+    {
+      "checkpoint_ref": "E.1b",
+      "outputs": [
+        "E.1b"
+      ]
+    },
+    {
+      "checkpoint_ref": "E.1d",
+      "outputs": [
+        "E.1d"
+      ]
+    }
+  ],
+  "conditions": {
+    "A": {
+      "bicyclist_to_bicycle": true,
+      "motorcyclist_to_motorcycle": true
+    },
+    "B": {
+      "bicyclist_to_bicycle": true,
+      "motorcyclist_to_motorcycle": false
+    },
+    "C": {
+      "bicyclist_to_bicycle": false,
+      "motorcyclist_to_motorcycle": true
+    },
+    "D": {
+      "bicyclist_to_bicycle": false,
+      "motorcyclist_to_motorcycle": false
+    }
+  },
+  "protocol_ref": "bev08",
+  "height_ref": "height",
+  "order": [
+    "Verify immutable path, size, SHA256, epoch, config, class mapping, model_ema strict keys. Check saved cache metadata and sorted 08 scan IDs; never rebuild.",
+    "One EMA load per unique checkpoint digest. One forward per batch per single-pass path. Preserve batch size, order, precision and backend flags.",
+    "C.2 regular alpha=1 output is distinct from D.2 stage1 alpha=1.2. Retain D2 class-alpha wrapper without changing its weights. Share exactly one raw stage1 between Hard and Soft. No height correction on assignment. Compute both alpha maps with build_alpha_maps(raw_stage1_logits, mask); run both stage2 forwards. Optional corrected stage1 control uses a separate prediction copy.",
+    "For every final output take argmax once; derive four independent predictions from unchanged raw argmax and same input channel 0. Update four separate 20x20 confusion matrices; no logits stored on disk.",
+    "Check A against historical targets before interpreting other arms. If mismatch, keep diagnostics, block affected results and investigate. Do not retune threshold or select a new checkpoint."
+  ],
+  "sanity": [
+    "No changes except 7→2 or 8→3 at strictly z<−0.8. z=−0.8 unchanged; test boundary in FP32 after original inverse transform.",
+    "A + D == B + C elementwise in raw confusion counts; GT marginals unchanged; class IoU outside 2/3/7/8 exactly equal.",
+    "D−A mIoU = (D−B)+(D−C) up to numeric rounding. Report both removal effects and affected GT×prediction counts (all and nonignore).",
+    "Exactly 4071 distinct IDs in the same order; no skipped scans. Each raw confusion sum equals 4071×512×512. D2 raw stage1 and alpha maps identical across conditions."
+  ],
+  "acceptance": {
+    "reference": "evaluations.<id> in checkpoint_manifest.json; all historical validation targets correspond to A",
+    "miou_absolute_tolerance": 0.0001,
+    "accuracy_absolute_tolerance": 0.0001,
+    "rationale": "mIoU threshold follows D.1 REPRODUCTION_TOLERANCE (0.01 percentage points); accuracy and class thresholds are proposed H.0b controls, not historical promises.",
+    "per_class": "Require agreement at printed precision for rounded 8ch/C.2 (absolute ≤0.0005 plus FP epsilon); for full-precision E/D.2 flag differences >0.0001 for review. Investigate mismatches before release, especially low support IDs.",
+    "D2": "Compare stage1 corrected Baseline and both stage2 A matrices with results.json, document any cell count drift; stage1 is not C.2."
+  },
+  "outputs_planned": [
+    "provenance, scan list digest, software and precision flags, failures",
+    "per route × A/B/C/D raw confusion, mIoU, accuracy, 19 IoUs, GT support, deltas in percentage points",
+    "per-rule counts by GT including correct→wrong, wrong→correct, wrong→wrong; raw ID0 counts separately"
+  ],
+  "limitations": "Validation ablation conditional on best checkpoints selected under A; no test-set or retraining claims."
+}
